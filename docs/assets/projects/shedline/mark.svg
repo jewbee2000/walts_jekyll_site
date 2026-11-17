@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Shedline mark">
+  <title>Shedline mark</title>
+  <!-- record dot -->
+  <path fill="#D9532F" d="M78,256 A34,34 0 1 0 146,256 A34,34 0 1 0 78,256 Z"/>
+  <!-- three timeline segments: width = duration, height = level -->
+  <path fill="#0B6B60" d="M194,156 H226 A24,24 0 0 1 250,180 V332 A24,24 0 0 1 226,356 H194 A24,24 0 0 1 170,332 V180 A24,24 0 0 1 194,156 Z"/>
+  <path fill="#3F9387" d="M294,212 H294 A20,20 0 0 1 314,232 V280 A20,20 0 0 1 294,300 H294 A20,20 0 0 1 274,280 V232 A20,20 0 0 1 294,212 Z"/>
+  <path fill="#0B6B60" d="M362,116 H410 A24,24 0 0 1 434,140 V372 A24,24 0 0 1 410,396 H362 A24,24 0 0 1 338,372 V140 A24,24 0 0 1 362,116 Z"/>
+</svg>

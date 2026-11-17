@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6ef">
+  <meta name="description" content="Shedline is an offline Android app that turns music practice into a timeline you can tap to replay.">
+  <title>Shedline — Music practice recorder</title>
+  <link rel="icon" href="/assets/projects/shedline/mark.svg">
+  <style>
+    * { box-sizing: border-box; }
+    :root { font-family: Inter, 'Segoe UI', sans-serif; color: #19382e; background: #f8f6ef; }
+    body { margin: 0; }
+    main { width: min(71rem, 100%); margin: 0 auto; padding: clamp(1.4rem, 5vw, 4.8rem); }
+    article { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(2rem, 6vw, 5.25rem); align-items: center; }
+    .copy, figure { min-width: 0; }
+    .brand { display: flex; align-items: center; gap: .7rem; font-size: .8rem; font-weight: 650; }
+    .brand img { display: block; width: 2.2rem; height: 2.2rem; background: #e4eee4; border-radius: .6rem; }
+    h1 { margin: 1.1rem 0 .6rem; font: 600 clamp(4.2rem, 7.2vw, 6.4rem)/1 Fraunces, Georgia, serif; letter-spacing: -.075em; }
+    .summary { margin: 0; font: 400 clamp(1.5rem, 2.4vw, 2rem)/1.19 Fraunces, Georgia, serif; max-width: 21ch; letter-spacing: -.025em; }
+    .description { border-top: 1px solid #c5cbc0; margin-top: 1.9rem; padding-top: .5rem; }
+    .description p { font-size: 1.04rem; line-height: 1.64; color: #35463c; margin: 1rem 0; }
+    .links { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.4rem; margin: 1.6rem 0; }
+    a { color: #164c3e; text-decoration-thickness: .08em; text-underline-offset: .2em; }
+    .links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 650; font-size: .94rem; }
+    .button { color: #fff; background: #164c3e; border-radius: .45rem; padding: .65rem 1.1rem; text-decoration: none; }
+    .button:hover { background: #0c3a30; }
+    a:focus-visible { outline: 3px solid #b84f31; outline-offset: 3px; }
+    .stack { margin: 0; font-size: .82rem; color: #526156; line-height: 1.5; }
+    figure { margin: 0; }
+    .screen { background: #d9e6d7; padding: 1.65rem 1rem; border-radius: 1.15rem; display: grid; justify-items: center; }
+    .screen img { display: block; width: min(100%, 15.7rem); height: auto; border: 1px solid #96a49b; border-radius: 1rem; box-shadow: 0 .75rem 1.5rem #183c2f24; }
+    figcaption { font-size: .81rem; line-height: 1.5; margin: .75rem .08rem 0; color: #526156; }
+    @media (max-width: 48rem) {
+      main { max-width: 37rem; }
+      article { grid-template-columns: 1fr; gap: 2.1rem; }
+      .screen img { width: min(100%, 18rem); }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article aria-labelledby="project-title">
+      <div class="copy">
+        <div class="brand"><img src="/assets/projects/shedline/mark.svg" alt="" width="36" height="36">Android · Beta 0.1.0</div>
+        <h1 id="project-title">Shedline</h1>
+        <p class="summary">An offline practice recorder for musicians.</p>
+        <div class="description">
+          <p>I built Shedline to make it easier to find a good take in a long practice recording. Press record, set the phone down, and play. When you stop, Shedline marks stretches of playing, talking, and quiet on a timeline. Tap a section to hear it again.</p>
+
+<p>You can name a piece or correct a label as you listen. The practice log adds up playing time by instrument and piece. Recording and analysis both happen on the phone, so you can use it without an account or a connection.</p>
+
+        </div>
+        <nav class="links" aria-label="Project links">
+          <a class="button" href="https://github.com/jewbee2000/Shedline/releases/tag/v0.1.0-beta">Beta download and demo</a>
+          <a href="https://github.com/jewbee2000/Shedline">Source on GitHub</a>
+        </nav>
+        <p class="stack">Built with Kotlin, Jetpack Compose, and LiteRT.</p>
+      </div>
+      <figure>
+        <div class="screen"><img src="/assets/projects/shedline/session-timeline.png" width="720" height="1600" alt="Shedline’s session timeline. A guitar scale is selected for playback, and a later section is labelled Kitchen waltz."></div>
+        <figcaption>Five minutes of playing in a six-minute sample session.</figcaption>
+      </figure>
+    </article>
+  </main>
+</body>
+</html>

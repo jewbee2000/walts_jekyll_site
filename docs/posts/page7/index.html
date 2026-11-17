@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="https://walter.teitelbaum.us/assets/css/open-color.min.css">
   <link rel="stylesheet" href="https://walter.teitelbaum.us/assets/css/syntax.css">
   <link rel="stylesheet" href="https://walter.teitelbaum.us/assets/css/styles.min.css?v=20261006-seo">
+  
   <link rel="stylesheet" href="/assets/css/experiment.css">
   <link rel="apple-touch-icon" sizes="180x180" href="https://walter.teitelbaum.us/assets/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="https://walter.teitelbaum.us/assets/favicon-32x32.png">
@@ -84,31 +85,38 @@
 
 <div>
   
-  <h1><a href="https://walter.teitelbaum.us/2026/10/04/abyssbench/">AbyssBench: Checking Controller Timing</a></h1>
+  <h1><a href="https://walter.teitelbaum.us/2026/10/04/driverforge/">DriverForge: Testing Instrument Drivers Without Hardware</a></h1>
   <time datetime="2026-10-04T00:00:00-07:00" class="post-date">October  4, 2026</time>
-  <p class="lead">Replay controller events and check whether the recorded response satisfies an explicit timing contract.</p>
-  <p>A controller can issue the right command while the machine continues doing the wrong thing. <a href="https://github.com/jewbee2000/abyssbench">AbyssBench</a> explores that distinction: when a sensor reading becomes stale or an actuator stops responding, did the controller issue the required response before its deadline—and does the recorded evidence actually establish that?</p>
+  <p class="lead">A small Python tool for replaying protocol faults and inspecting how an instrument driver responds.</p>
+  <p>An instrument driver translates between software and a physical device. That translation can fail even when a response looks perfectly reasonable. For <a href="https://github.com/jewbee2000/driverforge">DriverForge</a>, I asked Codex to investigate a useful addition to existing instrument libraries, establish acceptance checks, and preserve failed examples.</p>
 
-<p>I see it as a small tool for engineers developing control logic or reviewing test logs. It combines pytest with <a href="https://github.com/nickovic/rtamt">RTAMT</a>, an existing temporal monitoring library. Its contribution is the surrounding workflow: explicit timing rules, repeatable traces, and evidence that keeps commands separate from measured behavior.</p>
+<p>The result is a small Python tool for engineers maintaining instrument drivers, particularly when the hardware is unavailable in continuous integration. It supplies a simulated communication channel, controlled faults, and reports showing the exact bytes exchanged alongside the expected and observed results.</p>
 
 <h2 id="how-it-is-used">How it is used</h2>
 
-<p>I would start with the <a href="https://github.com/jewbee2000/abyssbench#try-it-locally-powershell-python-312">installation and offline demo</a>. The <a href="https://github.com/jewbee2000/abyssbench/blob/main/docs/API.md">public API walkthrough</a> offers two starting points: import a supported JSONL or explicitly mapped CSV trace, or supply a trusted Python controller to the example simulator. Define acceptable ranges, measurement age, response deadlines, and prohibited transitions; run the check; then inspect each rule’s verdict and supporting events. Incomplete observation windows remain inconclusive. A recent packet carrying an old measurement does not become fresh just because it arrived recently.</p>
+<p>The workflow starts with an explicit protocol contract and expected readings. An engineer connects a driver to the test transport, schedules faults such as fragmented responses or timeouts, then inspects the resulting HTML or JSON report. The <a href="https://github.com/jewbee2000/driverforge/blob/main/docs/PUBLIC_API.md">public API</a> also provides a pytest fixture. One integration uses an unchanged PyMeasure Agilent34410A driver through its existing adapter interface. <a href="https://pymeasure.readthedocs.io/en/stable/dev/adding_instruments/tests.html">PyMeasure already supports protocol testing</a>; DriverForge’s contribution is the reusable fault schedules and detailed diagnostic records.</p>
+
+<p>After following the <a href="https://github.com/jewbee2000/driverforge#install-and-demonstrate">installation instructions</a> and activating the environment, run:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>python -m driverforge demo --offline --output artifacts/demo
+</code></pre></div></div>
+
+<p>Open <code class="language-plaintext highlighter-rouge">artifacts/demo/report.html</code> to explore the evidence.</p>
 
 <h2 id="a-small-example">A small example</h2>
 
-<p>The pump-and-valve example makes the distinction visible. The simulated valve sticks closed at 500 milliseconds. At 1,010 milliseconds, the controller detects the persistent mismatch and issues pump-off and valve-open commands. The valve remains closed. The response check can pass because the required commands were issued; that says nothing about mechanical recovery.</p>
+<p>One example makes the purpose concrete. A deliberately broken reference driver interprets hexadecimal <code class="language-plaintext highlighter-rouge">FB2E</code> as an unsigned temperature value, producing <strong>643.02 °C</strong> instead of <strong>−12.34 °C</strong>. The report preserves the response bytes and the incorrect interpretation, making the mistake traceable.</p>
 
-<figure class="experiment-figure">
-  <a href="/assets/files/agentic-engineering/abyss-timing.png"><img src="/assets/files/agentic-engineering/abyss-timing.png" alt="Simulation timeline: a valve sticks at 500 milliseconds and the controller issues safe commands at 1,010 milliseconds while the valve remains closed." loading="lazy" width="1920" height="1120" /></a>
-  <figcaption>Recorded simulation events: commanded and actual valve positions remain separate.</figcaption>
+<figure class="experiment-figure compact">
+  <a href="/assets/files/agentic-engineering/driver-signed-failure.png"><img src="/assets/files/agentic-engineering/driver-signed-failure.png" alt="DriverForge report showing expected minus 12.34 degrees Celsius and observed 643.02 after a deliberately incorrect unsigned decode." loading="lazy" width="755" height="1060" /></a>
+  <figcaption>A seeded decoding defect under synthetic replay; no hardware measurement is involved.</figcaption>
 </figure>
 
 <h2 id="validation-and-limits">Validation and limits</h2>
 
-<p>The original release passed 116 tests. The publication review nevertheless found two edge cases: a single observation could crash the monitor, and a command preceding a fault at the same timestamp could incorrectly satisfy its response rule. Both were repaired; the publication audit passed <strong>124 tests</strong>. The <a href="https://github.com/jewbee2000/abyssbench/blob/main/evidence/publication-audit/README.md">audit preserves the failing cases</a>.</p>
+<p>The publication audit passed <strong>100 tests</strong>. That includes six regressions added during publication review after discovering that report comparison missed changes to completion status and source evidence. Separately, the offline demo passes 39 reference cases and rejects six deliberately introduced defects.</p>
 
-<p>The tool supports one clock and trusted controller callbacks; its fluid model is uncalibrated, with no hardware validation. A real trace and an independent engineer’s trial are the next useful tests.</p>
+<p>I would treat this as a starting point for driver development. No physical instruments or independent practitioners have validated it. The reference protocols are fictional, Windows/Python 3.12 is the verified environment, and two synthetic fault cases still fail the upstream integration’s stated consumer contract. Those failures remain visible in the <a href="https://github.com/jewbee2000/driverforge/tree/main/evidence/article-audit">audit evidence</a>.</p>
 
   
 </div>
@@ -116,7 +124,7 @@
 
   </main>
   <footer>
-  <small>&copy; <time datetime="2026-10-18T21:08:52-07:00">2026</time>
+  <small>&copy; <time datetime="2026-11-17T08:18:53-08:00">2026</time>
     Walter Teitelbaum. All rights reserved.</small>
 </footer>
 

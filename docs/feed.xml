@@ -1,4 +1,6 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://walter.teitelbaum.us/feed.xml" rel="self" type="application/atom+xml" /><link href="https://walter.teitelbaum.us/" rel="alternate" type="text/html" /><updated>2026-10-18T20:55:17-07:00</updated><id>https://walter.teitelbaum.us/feed.xml</id><title type="html">Walter Teitelbaum</title><subtitle>Walter Teitelbaum is an automation and mechatronics engineer in Seattle. Explore his engineering projects, technical notes, and resume.</subtitle><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><entry><title type="html">SpinLab XR: Rotor Balancing in Virtual Reality</title><link href="https://walter.teitelbaum.us/2026/10/18/spinlab-xr/" rel="alternate" type="text/html" title="SpinLab XR: Rotor Balancing in Virtual Reality" /><published>2026-10-18T00:00:00-07:00</published><updated>2026-10-18T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2026/10/18/spinlab-xr</id><content type="html" xml:base="https://walter.teitelbaum.us/2026/10/18/spinlab-xr/"><![CDATA[<p>An off-center mass can make a spinning assembly shake. Correcting it takes more
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://walter.teitelbaum.us/feed.xml" rel="self" type="application/atom+xml" /><link href="https://walter.teitelbaum.us/" rel="alternate" type="text/html" /><updated>2026-11-17T08:18:53-08:00</updated><id>https://walter.teitelbaum.us/feed.xml</id><title type="html">Walter Teitelbaum</title><subtitle>Walter Teitelbaum is an automation and mechatronics engineer in Seattle. Explore his engineering projects, technical notes, and resume.</subtitle><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><entry><title type="html">Shedline</title><link href="https://walter.teitelbaum.us/shedline/" rel="alternate" type="text/html" title="Shedline" /><published>2026-11-17T00:00:00-08:00</published><updated>2026-11-17T00:00:00-08:00</updated><id>https://walter.teitelbaum.us/shedline</id><content type="html" xml:base="https://walter.teitelbaum.us/shedline/"><![CDATA[<p>I built Shedline to make it easier to find a good take in a long practice recording. Press record, set the phone down, and play. When you stop, Shedline marks stretches of playing, talking, and quiet on a timeline. Tap a section to hear it again.</p>
+
+<p>You can name a piece or correct a label as you listen. The practice log adds up playing time by instrument and piece. Recording and analysis both happen on the phone, so you can use it without an account or a connection.</p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[Record a practice session, replay a take, and track playing time by instrument and piece. Recording and analysis run on the phone.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://walter.teitelbaum.us/assets/images/project-cards/shedline.png" /><media:content medium="image" url="https://walter.teitelbaum.us/assets/images/project-cards/shedline.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">SpinLab XR: Rotor Balancing in Virtual Reality</title><link href="https://walter.teitelbaum.us/2026/10/18/spinlab-xr/" rel="alternate" type="text/html" title="SpinLab XR: Rotor Balancing in Virtual Reality" /><published>2026-10-18T00:00:00-07:00</published><updated>2026-10-18T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2026/10/18/spinlab-xr</id><content type="html" xml:base="https://walter.teitelbaum.us/2026/10/18/spinlab-xr/"><![CDATA[<p>An off-center mass can make a spinning assembly shake. Correcting it takes more
 than adding a weight: you need to measure the vibration, understand its timing,
 and determine where a correction will help. I built <strong>SpinLab XR</strong> to make that
 process something you can explore with your hands.</p>
@@ -276,7 +278,32 @@ Loop pressure drop: (Kpipe + Kvalve/z²) Q², for z &gt; 0</pre>
 
 <p>The selected 240-second demo took 8.43 wall seconds on the Windows workstation. Its observed process peaks met the chosen laptop budget, with monitoring limits documented; this is not a hard-real-time claim. The <a href="https://github.com/jewbee2000/virtual-thermal-fluid-lab/releases/tag/v0.1.0">source and release</a> include reproduction commands and the full evidence.</p>
 
-<p>Physical validation remains <strong>NOT_STARTED</strong>. The lumped thermal model omits fluid travel-time delays, local gradients, phase change, and pump dissipation. The next experiment is an indicator-only Pico capture of acquisition, arming, latching, reconnects, and timing, followed by measured water-loop experiments with separate holdout runs.</p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[Inside Virtual Thermal Fluid Lab: deterministic simulation, portable embedded control, fault scenarios, verified results, and an inspectable replay.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://walter.teitelbaum.us/assets/projects/virtual-thermal-fluid-lab/nominal.png" /><media:content medium="image" url="https://walter.teitelbaum.us/assets/projects/virtual-thermal-fluid-lab/nominal.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">RFQFuzz: Regression Tests for Drawing Reviewers</title><link href="https://walter.teitelbaum.us/2026/10/04/rfqfuzz/" rel="alternate" type="text/html" title="RFQFuzz: Regression Tests for Drawing Reviewers" /><published>2026-10-04T00:00:00-07:00</published><updated>2026-10-04T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2026/10/04/rfqfuzz</id><content type="html" xml:base="https://walter.teitelbaum.us/2026/10/04/rfqfuzz/"><![CDATA[<p><a href="https://github.com/jewbee2000/rfq-fuzz">RFQFuzz</a> is a local regression toolkit for engineers developing or adopting reviewers of CNC request-for-quotation packages. It checks whether a change to a review prompt, rule engine, or capability profile changes the findings on controlled STEP models and drawings.</p>
+<p>Physical validation remains <strong>NOT_STARTED</strong>. The lumped thermal model omits fluid travel-time delays, local gradients, phase change, and pump dissipation. The next experiment is an indicator-only Pico capture of acquisition, arming, latching, reconnects, and timing, followed by measured water-loop experiments with separate holdout runs.</p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[Inside Virtual Thermal Fluid Lab: deterministic simulation, portable embedded control, fault scenarios, verified results, and an inspectable replay.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://walter.teitelbaum.us/assets/projects/virtual-thermal-fluid-lab/nominal.png" /><media:content medium="image" url="https://walter.teitelbaum.us/assets/projects/virtual-thermal-fluid-lab/nominal.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">FixtureForge: Checking Tool Access in CAD</title><link href="https://walter.teitelbaum.us/2026/10/04/fixtureforge/" rel="alternate" type="text/html" title="FixtureForge: Checking Tool Access in CAD" /><published>2026-10-04T00:00:00-07:00</published><updated>2026-10-04T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2026/10/04/fixtureforge</id><content type="html" xml:base="https://walter.teitelbaum.us/2026/10/04/fixtureforge/"><![CDATA[<p>A part can fit inside a fixture while leaving no route for a screwdriver or connector to reach it. <a href="https://github.com/jewbee2000/fixtureforge">FixtureForge</a> checks that narrower assembly question: can a simplified tool follow a specified straight path without intersecting the parts around it?</p>
+
+<p>I see this as a small, inspectable integration of existing CAD tools. CadQuery supplies the geometric operations; FixtureForge adds an input contract, repeatable checks, and reports identifying the obstructing part. Its <a href="https://github.com/jewbee2000/fixtureforge/blob/main/docs/BASELINE.md">comparison with CadQuery, build123d, and CADCLAW</a> illustrates why checking only the starting and ending positions can miss an obstacle in between.</p>
+
+<h2 id="how-it-is-used">How it is used</h2>
+
+<p>The intended user is an engineer checking access in a fixture or small assembly. After following the <a href="https://github.com/jewbee2000/fixtureforge#reproduce-locally">installation and demo instructions</a>, the workflow is:</p>
+
+<ol>
+  <li>Supply each part as a single-solid STEP file in millimetres.</li>
+  <li>Define a box or cylinder representing the tool, its starting and ending positions, and the parts present at that assembly stage in the <a href="https://github.com/jewbee2000/fixtureforge/blob/main/docs/PUBLIC_API.md">JSON access contract</a>.</li>
+  <li>Run the inspection and open the local HTML report. The check considers the volume occupied along the whole path.</li>
+</ol>
+
+<p>The supplied sensor-clamp demonstration deliberately routes a tool through the upper clamp. Its report shows approximately <strong>382.377 mm³</strong> of overlap. The demo also includes a corrected path, making it possible to inspect both outcomes.</p>
+
+<figure class="experiment-figure">
+  <a href="/assets/files/agentic-engineering/fixture-access.jpg"><img src="/assets/files/agentic-engineering/fixture-access.jpg" alt="FixtureForge report showing a deliberately obstructed tool path through a sensor clamp, with 382.377 cubic millimetres of overlap." loading="lazy" /></a>
+  <figcaption>A deliberately seeded obstruction. Purple shows the swept envelope; this is a geometry replay, not a physical measurement.</figcaption>
+</figure>
+
+<h2 id="validation-and-limits">Validation and limits</h2>
+
+<p>The publication audit passed <strong>61 tests</strong>; four inspect retained campaign evidence rather than rerunning those campaigns. The <a href="https://github.com/jewbee2000/fixtureforge/tree/main/evidence/publication-audit">audit evidence</a> records the checks. The software is runnable, with setup verified on Windows and Python 3.12.</p>
+
+<p>I would use it to investigate a declared access path, not approve an assembly. It supports straight translations and conservative envelopes, which can over-report collisions. It does not plan rotating motions or establish clamping force or material strength. The clamp has not been physically validated, and usefulness to an independent practitioner remains untested.</p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[Inspect whether a simplified tool can follow a declared path through a fixture or small assembly. Part of Walter Teitelbaum's two-day AI engineering experiment.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/fixture-access.jpg" /><media:content medium="image" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/fixture-access.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">RFQFuzz: Regression Tests for Drawing Reviewers</title><link href="https://walter.teitelbaum.us/2026/10/04/rfqfuzz/" rel="alternate" type="text/html" title="RFQFuzz: Regression Tests for Drawing Reviewers" /><published>2026-10-04T00:00:00-07:00</published><updated>2026-10-04T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2026/10/04/rfqfuzz</id><content type="html" xml:base="https://walter.teitelbaum.us/2026/10/04/rfqfuzz/"><![CDATA[<p><a href="https://github.com/jewbee2000/rfq-fuzz">RFQFuzz</a> is a local regression toolkit for engineers developing or adopting reviewers of CNC request-for-quotation packages. It checks whether a change to a review prompt, rule engine, or capability profile changes the findings on controlled STEP models and drawings.</p>
 
 <p>I initially considered a drawing-review tool. The <a href="https://github.com/jewbee2000/rfq-fuzz/blob/main/docs/RESEARCH_AND_GO_NO_GO.md">research into existing products</a> led to a narrower question: how can someone test the reviewer itself? RFQFuzz supplies known defects, corrected counterparts, and valid alternatives so that flagging every difference is not a successful strategy.</p>
 
@@ -304,32 +331,28 @@ Loop pressure drop: (Kpipe + Kvalve/z²) Q², for z &gt; 0</pre>
 
 <p>The publication audit passed <strong>278 tests</strong>, up from 270 after repairs to local-unit interpretation and process output limits. The <a href="https://github.com/jewbee2000/rfq-fuzz/tree/main/evidence/publication-code-audit">audit records</a> preserve that distinction.</p>
 
-<p>Its 145 validated core packets are development cases, with no holdout. The tool supports three finite geometry families, and its geometry checks share the OCCT kernel. It does not establish general drawing-review accuracy or approve manufacture. I see its potential in making regressions explainable; independent engineering use is still needed to assess its value.</p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[Compare reviewer behavior on controlled CAD and drawing packages, with evidence for each changed finding. Part of Walter Teitelbaum's two-day AI engineering experiment.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/rfq-plate.png" /><media:content medium="image" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/rfq-plate.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">FixtureForge: Checking Tool Access in CAD</title><link href="https://walter.teitelbaum.us/2026/10/04/fixtureforge/" rel="alternate" type="text/html" title="FixtureForge: Checking Tool Access in CAD" /><published>2026-10-04T00:00:00-07:00</published><updated>2026-10-04T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2026/10/04/fixtureforge</id><content type="html" xml:base="https://walter.teitelbaum.us/2026/10/04/fixtureforge/"><![CDATA[<p>A part can fit inside a fixture while leaving no route for a screwdriver or connector to reach it. <a href="https://github.com/jewbee2000/fixtureforge">FixtureForge</a> checks that narrower assembly question: can a simplified tool follow a specified straight path without intersecting the parts around it?</p>
+<p>Its 145 validated core packets are development cases, with no holdout. The tool supports three finite geometry families, and its geometry checks share the OCCT kernel. It does not establish general drawing-review accuracy or approve manufacture. I see its potential in making regressions explainable; independent engineering use is still needed to assess its value.</p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[Compare reviewer behavior on controlled CAD and drawing packages, with evidence for each changed finding. Part of Walter Teitelbaum's two-day AI engineering experiment.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/rfq-plate.png" /><media:content medium="image" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/rfq-plate.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">AbyssBench: Checking Controller Timing</title><link href="https://walter.teitelbaum.us/2026/10/04/abyssbench/" rel="alternate" type="text/html" title="AbyssBench: Checking Controller Timing" /><published>2026-10-04T00:00:00-07:00</published><updated>2026-10-04T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2026/10/04/abyssbench</id><content type="html" xml:base="https://walter.teitelbaum.us/2026/10/04/abyssbench/"><![CDATA[<p>A controller can issue the right command while the machine continues doing the wrong thing. <a href="https://github.com/jewbee2000/abyssbench">AbyssBench</a> explores that distinction: when a sensor reading becomes stale or an actuator stops responding, did the controller issue the required response before its deadline—and does the recorded evidence actually establish that?</p>
 
-<p>I see this as a small, inspectable integration of existing CAD tools. CadQuery supplies the geometric operations; FixtureForge adds an input contract, repeatable checks, and reports identifying the obstructing part. Its <a href="https://github.com/jewbee2000/fixtureforge/blob/main/docs/BASELINE.md">comparison with CadQuery, build123d, and CADCLAW</a> illustrates why checking only the starting and ending positions can miss an obstacle in between.</p>
+<p>I see it as a small tool for engineers developing control logic or reviewing test logs. It combines pytest with <a href="https://github.com/nickovic/rtamt">RTAMT</a>, an existing temporal monitoring library. Its contribution is the surrounding workflow: explicit timing rules, repeatable traces, and evidence that keeps commands separate from measured behavior.</p>
 
 <h2 id="how-it-is-used">How it is used</h2>
 
-<p>The intended user is an engineer checking access in a fixture or small assembly. After following the <a href="https://github.com/jewbee2000/fixtureforge#reproduce-locally">installation and demo instructions</a>, the workflow is:</p>
+<p>I would start with the <a href="https://github.com/jewbee2000/abyssbench#try-it-locally-powershell-python-312">installation and offline demo</a>. The <a href="https://github.com/jewbee2000/abyssbench/blob/main/docs/API.md">public API walkthrough</a> offers two starting points: import a supported JSONL or explicitly mapped CSV trace, or supply a trusted Python controller to the example simulator. Define acceptable ranges, measurement age, response deadlines, and prohibited transitions; run the check; then inspect each rule’s verdict and supporting events. Incomplete observation windows remain inconclusive. A recent packet carrying an old measurement does not become fresh just because it arrived recently.</p>
 
-<ol>
-  <li>Supply each part as a single-solid STEP file in millimetres.</li>
-  <li>Define a box or cylinder representing the tool, its starting and ending positions, and the parts present at that assembly stage in the <a href="https://github.com/jewbee2000/fixtureforge/blob/main/docs/PUBLIC_API.md">JSON access contract</a>.</li>
-  <li>Run the inspection and open the local HTML report. The check considers the volume occupied along the whole path.</li>
-</ol>
+<h2 id="a-small-example">A small example</h2>
 
-<p>The supplied sensor-clamp demonstration deliberately routes a tool through the upper clamp. Its report shows approximately <strong>382.377 mm³</strong> of overlap. The demo also includes a corrected path, making it possible to inspect both outcomes.</p>
+<p>The pump-and-valve example makes the distinction visible. The simulated valve sticks closed at 500 milliseconds. At 1,010 milliseconds, the controller detects the persistent mismatch and issues pump-off and valve-open commands. The valve remains closed. The response check can pass because the required commands were issued; that says nothing about mechanical recovery.</p>
 
 <figure class="experiment-figure">
-  <a href="/assets/files/agentic-engineering/fixture-access.jpg"><img src="/assets/files/agentic-engineering/fixture-access.jpg" alt="FixtureForge report showing a deliberately obstructed tool path through a sensor clamp, with 382.377 cubic millimetres of overlap." loading="lazy" /></a>
-  <figcaption>A deliberately seeded obstruction. Purple shows the swept envelope; this is a geometry replay, not a physical measurement.</figcaption>
+  <a href="/assets/files/agentic-engineering/abyss-timing.png"><img src="/assets/files/agentic-engineering/abyss-timing.png" alt="Simulation timeline: a valve sticks at 500 milliseconds and the controller issues safe commands at 1,010 milliseconds while the valve remains closed." loading="lazy" width="1920" height="1120" /></a>
+  <figcaption>Recorded simulation events: commanded and actual valve positions remain separate.</figcaption>
 </figure>
 
 <h2 id="validation-and-limits">Validation and limits</h2>
 
-<p>The publication audit passed <strong>61 tests</strong>; four inspect retained campaign evidence rather than rerunning those campaigns. The <a href="https://github.com/jewbee2000/fixtureforge/tree/main/evidence/publication-audit">audit evidence</a> records the checks. The software is runnable, with setup verified on Windows and Python 3.12.</p>
+<p>The original release passed 116 tests. The publication review nevertheless found two edge cases: a single observation could crash the monitor, and a command preceding a fault at the same timestamp could incorrectly satisfy its response rule. Both were repaired; the publication audit passed <strong>124 tests</strong>. The <a href="https://github.com/jewbee2000/abyssbench/blob/main/evidence/publication-audit/README.md">audit preserves the failing cases</a>.</p>
 
-<p>I would use it to investigate a declared access path, not approve an assembly. It supports straight translations and conservative envelopes, which can over-report collisions. It does not plan rotating motions or establish clamping force or material strength. The clamp has not been physically validated, and usefulness to an independent practitioner remains untested.</p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[Inspect whether a simplified tool can follow a declared path through a fixture or small assembly. Part of Walter Teitelbaum's two-day AI engineering experiment.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/fixture-access.jpg" /><media:content medium="image" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/fixture-access.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">DriverForge: Testing Instrument Drivers Without Hardware</title><link href="https://walter.teitelbaum.us/2026/10/04/driverforge/" rel="alternate" type="text/html" title="DriverForge: Testing Instrument Drivers Without Hardware" /><published>2026-10-04T00:00:00-07:00</published><updated>2026-10-04T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2026/10/04/driverforge</id><content type="html" xml:base="https://walter.teitelbaum.us/2026/10/04/driverforge/"><![CDATA[<p>An instrument driver translates between software and a physical device. That translation can fail even when a response looks perfectly reasonable. For <a href="https://github.com/jewbee2000/driverforge">DriverForge</a>, I asked Codex to investigate a useful addition to existing instrument libraries, establish acceptance checks, and preserve failed examples.</p>
+<p>The tool supports one clock and trusted controller callbacks; its fluid model is uncalibrated, with no hardware validation. A real trace and an independent engineer’s trial are the next useful tests.</p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[Replay controller events and check whether the recorded response satisfies an explicit timing contract. Part of Walter Teitelbaum's two-day AI engineering experiment.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/abyss-timing.png" /><media:content medium="image" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/abyss-timing.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">DriverForge: Testing Instrument Drivers Without Hardware</title><link href="https://walter.teitelbaum.us/2026/10/04/driverforge/" rel="alternate" type="text/html" title="DriverForge: Testing Instrument Drivers Without Hardware" /><published>2026-10-04T00:00:00-07:00</published><updated>2026-10-04T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2026/10/04/driverforge</id><content type="html" xml:base="https://walter.teitelbaum.us/2026/10/04/driverforge/"><![CDATA[<p>An instrument driver translates between software and a physical device. That translation can fail even when a response looks perfectly reasonable. For <a href="https://github.com/jewbee2000/driverforge">DriverForge</a>, I asked Codex to investigate a useful addition to existing instrument libraries, establish acceptance checks, and preserve failed examples.</p>
 
 <p>The result is a small Python tool for engineers maintaining instrument drivers, particularly when the hardware is unavailable in continuous integration. It supplies a simulated communication channel, controlled faults, and reports showing the exact bytes exchanged alongside the expected and observed results.</p>
 
@@ -357,28 +380,7 @@ Loop pressure drop: (Kpipe + Kvalve/z²) Q², for z &gt; 0</pre>
 
 <p>The publication audit passed <strong>100 tests</strong>. That includes six regressions added during publication review after discovering that report comparison missed changes to completion status and source evidence. Separately, the offline demo passes 39 reference cases and rejects six deliberately introduced defects.</p>
 
-<p>I would treat this as a starting point for driver development. No physical instruments or independent practitioners have validated it. The reference protocols are fictional, Windows/Python 3.12 is the verified environment, and two synthetic fault cases still fail the upstream integration’s stated consumer contract. Those failures remain visible in the <a href="https://github.com/jewbee2000/driverforge/tree/main/evidence/article-audit">audit evidence</a>.</p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[A small Python tool for replaying protocol faults and inspecting how an instrument driver responds. Part of Walter Teitelbaum's two-day AI engineering experiment.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/driver-signed-failure.png" /><media:content medium="image" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/driver-signed-failure.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">AbyssBench: Checking Controller Timing</title><link href="https://walter.teitelbaum.us/2026/10/04/abyssbench/" rel="alternate" type="text/html" title="AbyssBench: Checking Controller Timing" /><published>2026-10-04T00:00:00-07:00</published><updated>2026-10-04T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2026/10/04/abyssbench</id><content type="html" xml:base="https://walter.teitelbaum.us/2026/10/04/abyssbench/"><![CDATA[<p>A controller can issue the right command while the machine continues doing the wrong thing. <a href="https://github.com/jewbee2000/abyssbench">AbyssBench</a> explores that distinction: when a sensor reading becomes stale or an actuator stops responding, did the controller issue the required response before its deadline—and does the recorded evidence actually establish that?</p>
-
-<p>I see it as a small tool for engineers developing control logic or reviewing test logs. It combines pytest with <a href="https://github.com/nickovic/rtamt">RTAMT</a>, an existing temporal monitoring library. Its contribution is the surrounding workflow: explicit timing rules, repeatable traces, and evidence that keeps commands separate from measured behavior.</p>
-
-<h2 id="how-it-is-used">How it is used</h2>
-
-<p>I would start with the <a href="https://github.com/jewbee2000/abyssbench#try-it-locally-powershell-python-312">installation and offline demo</a>. The <a href="https://github.com/jewbee2000/abyssbench/blob/main/docs/API.md">public API walkthrough</a> offers two starting points: import a supported JSONL or explicitly mapped CSV trace, or supply a trusted Python controller to the example simulator. Define acceptable ranges, measurement age, response deadlines, and prohibited transitions; run the check; then inspect each rule’s verdict and supporting events. Incomplete observation windows remain inconclusive. A recent packet carrying an old measurement does not become fresh just because it arrived recently.</p>
-
-<h2 id="a-small-example">A small example</h2>
-
-<p>The pump-and-valve example makes the distinction visible. The simulated valve sticks closed at 500 milliseconds. At 1,010 milliseconds, the controller detects the persistent mismatch and issues pump-off and valve-open commands. The valve remains closed. The response check can pass because the required commands were issued; that says nothing about mechanical recovery.</p>
-
-<figure class="experiment-figure">
-  <a href="/assets/files/agentic-engineering/abyss-timing.png"><img src="/assets/files/agentic-engineering/abyss-timing.png" alt="Simulation timeline: a valve sticks at 500 milliseconds and the controller issues safe commands at 1,010 milliseconds while the valve remains closed." loading="lazy" width="1920" height="1120" /></a>
-  <figcaption>Recorded simulation events: commanded and actual valve positions remain separate.</figcaption>
-</figure>
-
-<h2 id="validation-and-limits">Validation and limits</h2>
-
-<p>The original release passed 116 tests. The publication review nevertheless found two edge cases: a single observation could crash the monitor, and a command preceding a fault at the same timestamp could incorrectly satisfy its response rule. Both were repaired; the publication audit passed <strong>124 tests</strong>. The <a href="https://github.com/jewbee2000/abyssbench/blob/main/evidence/publication-audit/README.md">audit preserves the failing cases</a>.</p>
-
-<p>The tool supports one clock and trusted controller callbacks; its fluid model is uncalibrated, with no hardware validation. A real trace and an independent engineer’s trial are the next useful tests.</p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[Replay controller events and check whether the recorded response satisfies an explicit timing contract. Part of Walter Teitelbaum's two-day AI engineering experiment.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/abyss-timing.png" /><media:content medium="image" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/abyss-timing.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">3D Printed Bicycle Components</title><link href="https://walter.teitelbaum.us/2025/04/01/3D-Printed-Bicycle-Components/" rel="alternate" type="text/html" title="3D Printed Bicycle Components" /><published>2025-04-01T00:00:00-07:00</published><updated>2025-04-01T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2025/04/01/3D%20Printed%20Bicycle%20Components</id><content type="html" xml:base="https://walter.teitelbaum.us/2025/04/01/3D-Printed-Bicycle-Components/"><![CDATA[<p>My buddy <a href="https://www.youtube.com/@archmdz">Ari Klau</a> is a badass professional triathlete. However, he has not seen much financial success in the sport yet and does not have a bicycle brand as a sponsor. The sport of triathlon is extremely dependent on marginal gains in aerodynamics for competitive success. The fastest athletes in the world spend countless hours in the wind tunnel, testing various components and positions on the bicycle to become as slippery as possible.</p>
+<p>I would treat this as a starting point for driver development. No physical instruments or independent practitioners have validated it. The reference protocols are fictional, Windows/Python 3.12 is the verified environment, and two synthetic fault cases still fail the upstream integration’s stated consumer contract. Those failures remain visible in the <a href="https://github.com/jewbee2000/driverforge/tree/main/evidence/article-audit">audit evidence</a>.</p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[A small Python tool for replaying protocol faults and inspecting how an instrument driver responds. Part of Walter Teitelbaum's two-day AI engineering experiment.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/driver-signed-failure.png" /><media:content medium="image" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/driver-signed-failure.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">3D Printed Bicycle Components</title><link href="https://walter.teitelbaum.us/2025/04/01/3D-Printed-Bicycle-Components/" rel="alternate" type="text/html" title="3D Printed Bicycle Components" /><published>2025-04-01T00:00:00-07:00</published><updated>2025-04-01T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2025/04/01/3D%20Printed%20Bicycle%20Components</id><content type="html" xml:base="https://walter.teitelbaum.us/2025/04/01/3D-Printed-Bicycle-Components/"><![CDATA[<p>My buddy <a href="https://www.youtube.com/@archmdz">Ari Klau</a> is a badass professional triathlete. However, he has not seen much financial success in the sport yet and does not have a bicycle brand as a sponsor. The sport of triathlon is extremely dependent on marginal gains in aerodynamics for competitive success. The fastest athletes in the world spend countless hours in the wind tunnel, testing various components and positions on the bicycle to become as slippery as possible.</p>
 
 <p>Without access to resources like that, I have been using my knowledge of aerodynamics to design and print various components for Ari’s race bike in order to give him an opportunity to compete with the best in the world.</p>
 
@@ -406,213 +408,4 @@ Loop pressure drop: (Kpipe + Kvalve/z²) Q², for z &gt; 0</pre>
 <img src="https://walter.teitelbaum.us/assets/files/Theater4.jpg" alt="Picture 4" title="Picture 4" />
 <img src="https://walter.teitelbaum.us/assets/files/Theater3.jpg" alt="Picture 3" title="Picture 3" />
 <img src="https://walter.teitelbaum.us/assets/files/Theater2.jpg" alt="Picture 2" title="Picture 2" />
-<img src="https://walter.teitelbaum.us/assets/files/Theater1.jpg" alt="Picture 1" title="Picture 1" /></p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[Being the logician that I am, I generally tend to fabricate concepts for projects based on real problems that need solving. However, in this example, I fabricated a problem for myself, not because it needed solving, but because I was excited to solve it.]]></summary></entry><entry><title type="html">Word Chain</title><link href="https://walter.teitelbaum.us/2024/04/02/Word-Chain/" rel="alternate" type="text/html" title="Word Chain" /><published>2024-04-02T00:00:00-07:00</published><updated>2024-04-02T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2024/04/02/Word%20Chain</id><content type="html" xml:base="https://walter.teitelbaum.us/2024/04/02/Word-Chain/"><![CDATA[<h1 id="compound-noun-chain-game">Compound Noun Chain Game</h1>
-
-<p>This is a web-based daily game (like wordle) where players find a chain of compound nouns from noun-A to noun-B. Each entered noun is validated to form a compound noun with the previous noun. If a prefix chain is invalid, progress cannot be made until the last noun in the chain is cleared and replaced with a valid compound. If noun-B is reached, the user’s solution is registered, something celebratory happens, and the user’s cumulative stats are shown.</p>
-
-<p><img src="https://walter.teitelbaum.us/assets/files/word_chain.png" alt="Screenshot" title="Screenshot" /></p>
-
-<h1 id="-wordchain-game-backend">🧩 Wordchain Game Backend</h1>
-
-<p>My dad invented this game, but I wrote the whole backend and frontend implementation. I coded the app with <strong>Ruby</strong> and the <strong>Sinatra</strong> framework. It utilizes <strong>ActiveRecord</strong> for database management and <strong>Redis</strong> for fast caching and word validation.</p>
-
-<p>The backend handles:</p>
-<ul>
-  <li>User interaction and session tracking</li>
-  <li>Word chain validation logic</li>
-  <li>User statistics management and persistence</li>
-</ul>
-
-<hr />
-
-<h2 id="-technologies-used">🔧 Technologies Used</h2>
-
-<ul>
-  <li><strong><a href="http://sinatrarb.com/">Sinatra</a></strong> – Lightweight Ruby web framework for HTTP routing</li>
-  <li><strong><a href="https://guides.rubyonrails.org/active_record_basics.html">ActiveRecord</a></strong> – ORM for interacting with the database</li>
-  <li><strong><a href="https://redis.io/">Redis</a></strong> – In-memory data structure store for compound noun validation</li>
-  <li><strong><a href="https://github.com/cyu/rack-cors">Rack::Cors</a></strong> – Middleware for Cross-Origin Resource Sharing</li>
-  <li><strong><a href="https://www.sqlite.org/index.html">SQLite3</a></strong> – Simple file-based relational database</li>
-</ul>
-
-<hr />
-
-<h2 id="-project-structure">📁 Project Structure</h2>
-
-<h3 id="apprb"><code class="language-plaintext highlighter-rouge">app.rb</code></h3>
-<p>Main Sinatra app file:</p>
-<ul>
-  <li>Defines core API routes:
-    <ul>
-      <li><code class="language-plaintext highlighter-rouge">GET /game</code> – Retrieve game data</li>
-      <li><code class="language-plaintext highlighter-rouge">GET /stats</code> – Get user statistics</li>
-      <li><code class="language-plaintext highlighter-rouge">POST /chain</code> and <code class="language-plaintext highlighter-rouge">POST /soln</code> – Validate submitted word chains</li>
-    </ul>
-  </li>
-  <li>Initializes Redis</li>
-  <li>Includes helper methods for standardized responses and validation</li>
-</ul>
-
-<h3 id="modelsuserrb"><code class="language-plaintext highlighter-rouge">models/user.rb</code></h3>
-<p>Defines the <code class="language-plaintext highlighter-rouge">User</code> model with the following attributes:</p>
-<ul>
-  <li><code class="language-plaintext highlighter-rouge">uuid</code></li>
-  <li><code class="language-plaintext highlighter-rouge">won</code></li>
-  <li><code class="language-plaintext highlighter-rouge">current_streak</code></li>
-  <li><code class="language-plaintext highlighter-rouge">max_streak</code></li>
-</ul>
-
-<p>These fields track user-specific performance stats.</p>
-
-<h3 id="modelsinitrb"><code class="language-plaintext highlighter-rouge">models/init.rb</code></h3>
-<p>Initializes all models:</p>
-<ul>
-  <li><code class="language-plaintext highlighter-rouge">User</code></li>
-  <li><code class="language-plaintext highlighter-rouge">Game</code></li>
-  <li><code class="language-plaintext highlighter-rouge">Solution</code></li>
-</ul>
-
-<h3 id="dbschemarb"><code class="language-plaintext highlighter-rouge">db/schema.rb</code></h3>
-<p>Represents the current schema definition for the SQLite3 database:</p>
-<ul>
-  <li>Tables: <code class="language-plaintext highlighter-rouge">users</code>, <code class="language-plaintext highlighter-rouge">games</code>, <code class="language-plaintext highlighter-rouge">solutions</code></li>
-</ul>
-
-<h3 id="dbmigrate"><code class="language-plaintext highlighter-rouge">db/migrate/...</code></h3>
-<p>Includes a migration that updates the <code class="language-plaintext highlighter-rouge">shortest_path</code> column in the <code class="language-plaintext highlighter-rouge">games</code> table (from string to integer).</p>
-
-<h3 id="utilscsv2redisrb"><code class="language-plaintext highlighter-rouge">utils/csv2redis.rb</code></h3>
-<p>Utility script for populating Redis from a CSV file:</p>
-<ul>
-  <li>Normalizes compound nouns</li>
-  <li>Loads them into Redis for fast lookup during gameplay</li>
-</ul>
-
-<h3 id="specapp_specrb"><code class="language-plaintext highlighter-rouge">spec/app_spec.rb</code></h3>
-<p>RSpec tests to verify:</p>
-<ul>
-  <li>Core routes (<code class="language-plaintext highlighter-rouge">/</code>, <code class="language-plaintext highlighter-rouge">/game</code>, <code class="language-plaintext highlighter-rouge">/stats</code>) are working correctly</li>
-  <li>Application behavior meets expectations</li>
-</ul>
-
-<h3 id="gemfile"><code class="language-plaintext highlighter-rouge">Gemfile</code></h3>
-<p>Declares all gem dependencies:</p>
-<ul>
-  <li><code class="language-plaintext highlighter-rouge">sinatra</code>, <code class="language-plaintext highlighter-rouge">activerecord</code>, <code class="language-plaintext highlighter-rouge">redis</code>, <code class="language-plaintext highlighter-rouge">rspec</code>, etc.</li>
-</ul>
-
-<h3 id="configru"><code class="language-plaintext highlighter-rouge">config.ru</code></h3>
-<p>Rack configuration file used to launch the Sinatra server.</p>
-
-<h3 id="rakefile"><code class="language-plaintext highlighter-rouge">Rakefile</code></h3>
-<p>Defines database tasks using Rake and ActiveRecord, such as:</p>
-<ul>
-  <li><code class="language-plaintext highlighter-rouge">db:migrate</code></li>
-  <li><code class="language-plaintext highlighter-rouge">db:seed</code></li>
-</ul>
-
-<hr />
-
-<h2 id="-purpose-and-architecture">🚀 Purpose and Architecture</h2>
-
-<p>The backend serves as the core logic engine for a wordchain game. It:</p>
-
-<ul>
-  <li>Validates compound nouns using Redis for quick access</li>
-  <li>Tracks and persists user streaks and wins</li>
-  <li>Provides HTTP endpoints for frontend integration</li>
-</ul>
-
-<h3 id="components">Components:</h3>
-
-<table>
-  <thead>
-    <tr>
-      <th>Layer</th>
-      <th>Technology</th>
-      <th>Role</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Web Server</td>
-      <td>Sinatra</td>
-      <td>Handles HTTP requests</td>
-    </tr>
-    <tr>
-      <td>Persistence</td>
-      <td>SQLite3</td>
-      <td>Stores user and game data</td>
-    </tr>
-    <tr>
-      <td>Caching/Logic</td>
-      <td>Redis</td>
-      <td>Validates compound words and fast lookup</td>
-    </tr>
-    <tr>
-      <td>ORM</td>
-      <td>ActiveRecord</td>
-      <td>Maps Ruby objects to DB records</td>
-    </tr>
-  </tbody>
-</table>
-
-<hr />
-
-<h2 id="dictionary-api">Dictionary API</h2>
-
-<p>The Dictionary API validates prefix chains of compound nouns:</p>
-
-<p>GET /q?w[]=cow&amp;w[]=bell&amp;w[]=hop&amp;…</p>
-
-<p>It responds with JSON <code class="language-plaintext highlighter-rouge">{“result”:0}</code> or <code class="language-plaintext highlighter-rouge">{“result”:1}</code> indicating whether the given array of words is a valid chain of compound nouns.</p>
-
-<h2 id="backend-api">Backend API</h2>
-
-<p>The API endpoints are as follows:</p>
-
-<h3 id="get-game">GET /game</h3>
-
-<p>Responds with the daily game. E.g.</p>
-
-<p>{“from”:”dog”,”to”:”blade”,”steps”:6,”expires”:ts}</p>
-
-<h3 id="get-stats">GET /stats</h3>
-
-<p>Responds with the user’s stats. E.g.</p>
-
-<p>{“played”:100,”won”:60,”current_streak”:6,”max_streak”:10,”dist”:[60,20,10,2,1,1,7]}</p>
-
-<p>“dist” is a distribution of the user’s solutions: +0 (i.e. shortest valid solution), +1, +2, +3, +4, +5, +more than 5.</p>
-
-<h3 id="put-soln">PUT /soln</h3>
-
-<p>Allows the user to submit a solution to the daily game. Responds with a success Boolean and the updated user stats.</p>
-
-<h2 id="tables">Tables</h2>
-
-<h3 id="games">Games</h3>
-
-<p>Associations: <code class="language-plaintext highlighter-rouge">has_many solutions</code></p>
-
-<p>Fields: Game number, Date, Start word, End word, Shortest path</p>
-
-<h3 id="users">Users</h3>
-
-<p>Associations: <code class="language-plaintext highlighter-rouge">has_many solutions</code></p>
-
-<p>Fields: UUID, Won, Current_streak, Max_streak, Plus_1, Plus_2, Plus_3, Plus_4, Plus_5, Plus_more</p>
-
-<h3 id="solutions">Solutions</h3>
-
-<p>Associations: <code class="language-plaintext highlighter-rouge">belongs_to Game</code>, <code class="language-plaintext highlighter-rouge">belongs_to User</code></p>
-
-<p>Fields: User_id, Game_id, Timestamp, Chain (comma-separated list of words)</p>
-
-<h2 id="authentication">Authentication</h2>
-
-<p>Anonymous identity is provided through a UUID stored in a cookie. Best practices should be adopted for using this cookie to create a secure authenticated session with the user.</p>
-
-<h2 id="game-generation">Game Generation</h2>
-
-<p>Daily games will be pre-generated (e.g. a year in advance) with offline tools that Ben and Louis have written, manually created, and stored in a table on the backend server.</p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[Compound Noun Chain Game]]></summary></entry></feed>
+<img src="https://walter.teitelbaum.us/assets/files/Theater1.jpg" alt="Picture 1" title="Picture 1" /></p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[Being the logician that I am, I generally tend to fabricate concepts for projects based on real problems that need solving. However, in this example, I fabricated a problem for myself, not because it needed solving, but because I was excited to solve it.]]></summary></entry></feed>
