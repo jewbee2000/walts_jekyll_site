@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="494" viewBox="0 0 620 494" font-family="Arial,sans-serif" fill="#193f3d" stroke-linejoin="round" stroke-linecap="round"><title>Foot wall, viewed from inside, two backing strips installed</title><rect width="100%" height="100%" fill="#faf8f2"/>
+<defs><pattern id="waste" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M0 0 V10" stroke="#d5d7cf" stroke-width="3"/></pattern><filter id="soft" x="-50%" y="-60%" width="200%" height="220%"><feGaussianBlur stdDeviation="9"/></filter></defs>
+<rect x="58" y="89" width="504" height="161" rx="0" fill="#f6e6c9" stroke="#8a6e46" stroke-width="1"/>
+<rect x="58" y="250" width="504" height="161" rx="0" fill="#f6e6c9" stroke="#8a6e46" stroke-width="1"/>
+<rect x="79" y="61" width="462" height="49" rx="0" fill="#e8b97d" stroke="#8a6e46" stroke-width="1"/>
+<rect x="79" y="225.5" width="462" height="49" rx="0" fill="#e8b97d" stroke="#8a6e46" stroke-width="1"/>
+<rect x="79" y="390" width="462" height="49" rx="0" fill="#e8b97d" stroke="#8a6e46" stroke-width="1"/>
+<rect x="58" y="61" width="21" height="378" rx="0" fill="#e7cda5" stroke="#8a6e46" stroke-width="1"/>
+<rect x="541" y="61" width="21" height="378" rx="0" fill="#e7cda5" stroke="#8a6e46" stroke-width="1"/>
+<rect x="156" y="68" width="112" height="364" rx="0" fill="#93d4c1" stroke="#176d65" stroke-width="1.8"/>
+<text transform="translate(212.00,173.00) rotate(0)" text-anchor="middle" y="8.5" font-size="25" font-weight="600" fill="#193f3d">K</text>
+<circle cx="212.00" cy="85.50" r="4" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="212.00" cy="236.00" r="4" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="212.00" cy="264.00" r="4" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="212.00" cy="414.50" r="4" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<rect x="352" y="68" width="112" height="364" rx="0" fill="#93d4c1" stroke="#176d65" stroke-width="1.8"/>
+<text transform="translate(408.00,173.00) rotate(0)" text-anchor="middle" y="8.5" font-size="25" font-weight="600" fill="#193f3d">K</text>
+<circle cx="408.00" cy="85.50" r="4" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="408.00" cy="236.00" r="4" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="408.00" cy="264.00" r="4" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="408.00" cy="414.50" r="4" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<polyline points="58.00,56.00 58.00,31.00" fill="none" stroke="#6c8982" stroke-width="1.25" />
+<polyline points="156.00,56.00 156.00,31.00" fill="none" stroke="#6c8982" stroke-width="1.25" />
+<polyline points="58.00,39.00 156.00,39.00" fill="none" stroke="#193f3d" stroke-width="1.6" />
+<polygon points="68.00,42.70 58.00,39.00 68.00,35.30" fill="#193f3d"/>
+<polygon points="146.00,42.70 156.00,39.00 146.00,35.30" fill="#193f3d"/>
+<text transform="translate(107.00,21.57) rotate(0)" text-anchor="middle" y="7.14" font-size="21" font-weight="600" fill="#193f3d">7″</text>
+<polyline points="156.00,56.00 156.00,31.00" fill="none" stroke="#6c8982" stroke-width="1.25" />
+<polyline points="268.00,56.00 268.00,31.00" fill="none" stroke="#6c8982" stroke-width="1.25" />
+<polyline points="156.00,39.00 268.00,39.00" fill="none" stroke="#193f3d" stroke-width="1.6" />
+<polygon points="166.00,42.70 156.00,39.00 166.00,35.30" fill="#193f3d"/>
+<polygon points="258.00,42.70 268.00,39.00 258.00,35.30" fill="#193f3d"/>
+<text transform="translate(212.00,21.57) rotate(0)" text-anchor="middle" y="7.14" font-size="21" font-weight="600" fill="#193f3d">8″</text>
+<polyline points="268.00,56.00 268.00,31.00" fill="none" stroke="#6c8982" stroke-width="1.25" />
+<polyline points="352.00,56.00 352.00,31.00" fill="none" stroke="#6c8982" stroke-width="1.25" />
+<polyline points="268.00,39.00 352.00,39.00" fill="none" stroke="#193f3d" stroke-width="1.6" />
+<polygon points="278.00,42.70 268.00,39.00 278.00,35.30" fill="#193f3d"/>
+<polygon points="342.00,42.70 352.00,39.00 342.00,35.30" fill="#193f3d"/>
+<text transform="translate(310.00,21.57) rotate(0)" text-anchor="middle" y="7.14" font-size="21" font-weight="600" fill="#193f3d">6″</text>
+<polyline points="352.00,56.00 352.00,31.00" fill="none" stroke="#6c8982" stroke-width="1.25" />
+<polyline points="464.00,56.00 464.00,31.00" fill="none" stroke="#6c8982" stroke-width="1.25" />
+<polyline points="352.00,39.00 464.00,39.00" fill="none" stroke="#193f3d" stroke-width="1.6" />
+<polygon points="362.00,42.70 352.00,39.00 362.00,35.30" fill="#193f3d"/>
+<polygon points="454.00,42.70 464.00,39.00 454.00,35.30" fill="#193f3d"/>
+<text transform="translate(408.00,21.57) rotate(0)" text-anchor="middle" y="7.14" font-size="21" font-weight="600" fill="#193f3d">8″</text>
+<polyline points="464.00,56.00 464.00,31.00" fill="none" stroke="#6c8982" stroke-width="1.25" />
+<polyline points="562.00,56.00 562.00,31.00" fill="none" stroke="#6c8982" stroke-width="1.25" />
+<polyline points="464.00,39.00 562.00,39.00" fill="none" stroke="#193f3d" stroke-width="1.6" />
+<polygon points="474.00,42.70 464.00,39.00 474.00,35.30" fill="#193f3d"/>
+<polygon points="552.00,42.70 562.00,39.00 552.00,35.30" fill="#193f3d"/>
+<text transform="translate(513.00,21.57) rotate(0)" text-anchor="middle" y="7.14" font-size="21" font-weight="600" fill="#193f3d">7″</text>
+<text transform="translate(310.00,468.00) rotate(0)" text-anchor="middle" y="7.14" font-size="21" font-weight="600" fill="#193f3d">½″ clear at both ends of each strip</text>
+</svg>

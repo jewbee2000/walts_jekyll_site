@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="556" height="471" viewBox="0 0 556 471" font-family="Arial,sans-serif" fill="#193f3d" stroke-linejoin="round" stroke-linecap="round"><title>End wall</title><rect width="100%" height="100%" fill="#faf8f2"/>
+<defs><pattern id="waste" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M0 0 V10" stroke="#d5d7cf" stroke-width="3"/></pattern><filter id="soft" x="-50%" y="-60%" width="200%" height="220%"><feGaussianBlur stdDeviation="9"/></filter></defs>
+<rect x="88" y="103" width="432" height="138" rx="0" fill="#a5dcca" stroke="#217461" stroke-width="2"/>
+<rect x="88" y="241" width="432" height="138" rx="0" fill="#a5dcca" stroke="#217461" stroke-width="2"/>
+<rect x="106" y="79" width="396" height="42" rx="0" fill="#edd0a4" stroke="#8c6541" stroke-width="1.7"/>
+<text transform="translate(304.00,100.00) rotate(0)" text-anchor="middle" y="7.14" font-size="21" font-weight="600" fill="#193f3d">E</text>
+<rect x="106" y="220" width="396" height="42" rx="0" fill="#edd0a4" stroke="#8c6541" stroke-width="1.7"/>
+<text transform="translate(304.00,241.00) rotate(0)" text-anchor="middle" y="7.14" font-size="21" font-weight="600" fill="#193f3d">E</text>
+<rect x="106" y="361" width="396" height="42" rx="0" fill="#edd0a4" stroke="#8c6541" stroke-width="1.7"/>
+<text transform="translate(304.00,382.00) rotate(0)" text-anchor="middle" y="7.14" font-size="21" font-weight="600" fill="#193f3d">E</text>
+<text transform="translate(304.00,170.20) rotate(0)" text-anchor="middle" y="8.16" font-size="24" font-weight="600" fill="#193f3d">C    36″ × 11½″</text>
+<text transform="translate(304.00,311.80) rotate(0)" text-anchor="middle" y="8.16" font-size="24" font-weight="600" fill="#193f3d">C    36″ × 11½″</text>
+<polyline points="88.00,241.00 106.00,241.00" fill="none" stroke="#193f3d" stroke-width="1.5" />
+<polyline points="502.00,241.00 520.00,241.00" fill="none" stroke="#193f3d" stroke-width="1.5" />
+<polyline points="88.00,103.00 287.20,103.00" fill="none" stroke="#176d65" stroke-width="1.4" stroke-dasharray="6 5"/>
+<polyline points="320.80,103.00 520.00,103.00" fill="none" stroke="#176d65" stroke-width="1.4" stroke-dasharray="6 5"/>
+<polyline points="88.00,379.00 287.20,379.00" fill="none" stroke="#176d65" stroke-width="1.4" stroke-dasharray="6 5"/>
+<polyline points="320.80,379.00 520.00,379.00" fill="none" stroke="#176d65" stroke-width="1.4" stroke-dasharray="6 5"/>
+<circle cx="160.00" cy="112.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="160.00" cy="232.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="160.00" cy="250.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="160.00" cy="370.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="256.00" cy="112.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="256.00" cy="232.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="256.00" cy="250.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="256.00" cy="370.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="352.00" cy="112.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="352.00" cy="232.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="352.00" cy="250.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="352.00" cy="370.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="448.00" cy="112.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="448.00" cy="232.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="448.00" cy="250.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="448.00" cy="370.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="97.00" cy="151.00" r="4.4" fill="#faf8f2" stroke="#ad4d26" stroke-width="2.2"/>
+<circle cx="97.00" cy="199.00" r="4.4" fill="#faf8f2" stroke="#ad4d26" stroke-width="2.2"/>
+<circle cx="97.00" cy="283.00" r="4.4" fill="#faf8f2" stroke="#ad4d26" stroke-width="2.2"/>
+<circle cx="97.00" cy="331.00" r="4.4" fill="#faf8f2" stroke="#ad4d26" stroke-width="2.2"/>
+<circle cx="511.00" cy="151.00" r="4.4" fill="#faf8f2" stroke="#ad4d26" stroke-width="2.2"/>
+<circle cx="511.00" cy="199.00" r="4.4" fill="#faf8f2" stroke="#ad4d26" stroke-width="2.2"/>
+<circle cx="511.00" cy="283.00" r="4.4" fill="#faf8f2" stroke="#ad4d26" stroke-width="2.2"/>
+<circle cx="511.00" cy="331.00" r="4.4" fill="#faf8f2" stroke="#ad4d26" stroke-width="2.2"/>
+<polyline points="88.00,74.00 88.00,44.00" fill="none" stroke="#6c8982" stroke-width="1.25" />
+<polyline points="520.00,74.00 520.00,44.00" fill="none" stroke="#6c8982" stroke-width="1.25" />
+<polyline points="88.00,52.00 520.00,52.00" fill="none" stroke="#193f3d" stroke-width="1.6" />
+<polygon points="98.00,55.70 88.00,52.00 98.00,48.30" fill="#193f3d"/>
+<polygon points="510.00,55.70 520.00,52.00 510.00,48.30" fill="#193f3d"/>
+<text transform="translate(304.00,32.08) rotate(0)" text-anchor="middle" y="8.16" font-size="24" font-weight="600" fill="#193f3d">36″</text>
+<polyline points="83.00,79.00 40.00,79.00" fill="none" stroke="#6c8982" stroke-width="1.25" />
+<polyline points="83.00,403.00 40.00,403.00" fill="none" stroke="#6c8982" stroke-width="1.25" />
+<polyline points="48.00,79.00 48.00,403.00" fill="none" stroke="#193f3d" stroke-width="1.6" />
+<polygon points="44.30,89.00 48.00,79.00 51.70,89.00" fill="#193f3d"/>
+<polygon points="44.30,393.00 48.00,403.00 51.70,393.00" fill="#193f3d"/>
+<text transform="translate(28.08,241.00) rotate(90)" text-anchor="middle" y="8.16" font-size="24" font-weight="600" fill="#193f3d">27″</text>
+<text transform="translate(88.00,437.80) rotate(0)" text-anchor="start" y="6.12" font-size="18" font-weight="600" fill="#176d65">REAR EDGE AT TOP</text>
+<text transform="translate(520.00,437.80) rotate(0)" text-anchor="end" y="6.12" font-size="18" font-weight="600" fill="#176d65">MAKE TWO</text>
+</svg>

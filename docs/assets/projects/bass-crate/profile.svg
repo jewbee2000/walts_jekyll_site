@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="435" viewBox="0 0 960 435" font-family="Arial,sans-serif" fill="#193f3d" stroke-linejoin="round" stroke-linecap="round"><title>Fitting a covered bass to the rear panel, viewed from the side</title><rect width="100%" height="100%" fill="#faf8f2"/>
+<defs><pattern id="waste" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M0 0 V10" stroke="#d5d7cf" stroke-width="3"/></pattern><filter id="soft" x="-50%" y="-60%" width="200%" height="220%"><feGaussianBlur stdDeviation="9"/></filter></defs>
+<rect x="60" y="302" width="15" height="35" rx="0" fill="#e7bd87" stroke="#895e37" stroke-width="1.4"/>
+<rect x="60" y="184.5" width="15" height="35" rx="0" fill="#e7bd87" stroke="#895e37" stroke-width="1.4"/>
+<rect x="60" y="67" width="15" height="35" rx="0" fill="#e7bd87" stroke="#895e37" stroke-width="1.4"/>
+<rect x="885" y="302" width="15" height="35" rx="0" fill="#e7bd87" stroke="#895e37" stroke-width="1.4"/>
+<rect x="885" y="184.5" width="15" height="35" rx="0" fill="#e7bd87" stroke="#895e37" stroke-width="1.4"/>
+<rect x="885" y="67" width="15" height="35" rx="0" fill="#e7bd87" stroke="#895e37" stroke-width="1.4"/>
+<rect x="56.5625" y="87" width="3.4375" height="230" rx="0" fill="#f5dfbb" stroke="#895e37" stroke-width="1.4"/>
+<rect x="900" y="87" width="3.4375" height="230" rx="0" fill="#f5dfbb" stroke="#895e37" stroke-width="1.4"/>
+<rect x="60" y="337" width="840" height="3.4375" rx="0" fill="#f5dfbb" stroke="#895e37" stroke-width="1.4"/>
+<rect x="60" y="63.5625" width="840" height="3.4375" rx="0" fill="#f5dfbb" stroke="#895e37" stroke-width="1.4"/>
+<rect x="182.5" y="48.5625" width="35" height="15" rx="0" fill="#e7bd87" stroke="#895e37" stroke-width="1.4"/>
+<rect x="192.5" y="340.438" width="15" height="25" rx="0" fill="#e7bd87" stroke="#895e37" stroke-width="1.4"/>
+<rect x="462.5" y="48.5625" width="35" height="15" rx="0" fill="#e7bd87" stroke="#895e37" stroke-width="1.4"/>
+<rect x="472.5" y="340.438" width="15" height="25" rx="0" fill="#e7bd87" stroke="#895e37" stroke-width="1.4"/>
+<rect x="742.5" y="48.5625" width="35" height="15" rx="0" fill="#e7bd87" stroke="#895e37" stroke-width="1.4"/>
+<rect x="752.5" y="340.438" width="15" height="25" rx="0" fill="#e7bd87" stroke="#895e37" stroke-width="1.4"/>
+<rect x="80" y="340.438" width="80" height="15" rx="0" fill="#efa464" stroke="#895e37" stroke-width="1.4"/>
+<rect x="660" y="340.438" width="80" height="15" rx="0" fill="#efa464" stroke="#895e37" stroke-width="1.4"/>
+<rect x="124" y="313" width="345" height="24" rx="3" fill="#a0d8c4" stroke="#176d65" stroke-width="1.4"/>
+<path transform="translate(60,337) scale(10,-10)" d="M61 0 H67 V8.4 L61 9.6Z" fill="#a0d8c4" stroke="#176d65" stroke-width="0.16"/>
+<path transform="translate(60,337) scale(10,-10)" d="M6.21 2.7 C14 2 29 2.2 40.9 2.4 L49.92 5.75 L49.92 13.5 Q25 16.4 6.21 13.8Z" fill="#e7a854" stroke="#78411d" stroke-width="0.16"/>
+<path transform="translate(60,337) scale(10,-10)" d="M6.21 3.1 C14 2.4 29 2.6 40.9 2.8 L49.92 6.15 M6.21 13.4 Q25 16 49.92 13.1" fill="none" stroke="#78411d" stroke-width="0.16"/>
+<path transform="translate(60,337) scale(10,-10)" d="M48.8 5.6 L51 5.6 Q51.3 11.53 53 11.2 L69.4 7.92 Q74 7 77.4 3.2 L79.3 4.88 Q76.9 9.5 69.4 10.4 L49 14.3 Z" fill="#e7a854" stroke="#78411d" stroke-width="0.16"/>
+<circle cx="846.00" cy="292.00" r="16.5" fill="#e7a854" stroke="#78411d" stroke-width="1.6"/>
+<circle cx="846.00" cy="292.00" r="7.5" fill="#b77635" stroke="#78411d" stroke-width="1"/>
+<circle cx="780.00" cy="246.00" r="5" fill="#edc681" stroke="#78411d" stroke-width="1"/>
+<circle cx="809.00" cy="258.00" r="5" fill="#edc681" stroke="#78411d" stroke-width="1"/>
+<path transform="translate(60,337) scale(10,-10)" d="M32.9 16.55 L69.4 9.95 L69.4 10.9 L32.9 17.6Z" fill="#193f3d" stroke="#193f3d" stroke-width="0.16"/>
+<path transform="translate(60,337) scale(10,-10)" d="M26.2 14.84 L26.6 21.4 H27.1 L27.6 14.84Z" fill="#f9d095" stroke="#78411d" stroke-width="0.16"/>
+<path transform="translate(60,337) scale(10,-10)" d="M6.21 13.8 L18 18.2 L18 19.95 L6.21 14.1 Z" fill="#193f3d" stroke="#193f3d" stroke-width="0.16"/>
+<path transform="translate(60,337) scale(10,-10)" d="M35 17.22 L38.15 16.65 L38.15 18.68 L35 19.38Z" fill="#a0d8c4" stroke="#176d65" stroke-width="0.16"/>
+<polyline points="240.00,137.50 328.00,123.30 754.00,227.80 828.00,264.50" fill="none" stroke="#193f3d" stroke-width="1.8" />
+<rect x="97.5" y="252.5" width="24.6" height="10" rx="2" fill="#193f3d" stroke="#193f3d" stroke-width="1.4"/>
+<polyline points="110.00,262.50 110.00,337.00" fill="none" stroke="#176d65" stroke-width="1.7" stroke-dasharray="5 4"/>
+<circle cx="110.00" cy="262.50" r="3.7" fill="#176d65" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="110.00" cy="299.75" r="17.0" fill="#193f3d" stroke="#faf8f2" stroke-width="2"/>
+<text transform="translate(110.00,299.75) rotate(0)" text-anchor="middle" y="6.8" font-size="20" font-weight="700" fill="white">P</text>
+<polyline points="700.00,247.00 700.00,337.00" fill="none" stroke="#176d65" stroke-width="1.7" stroke-dasharray="5 4"/>
+<circle cx="700.00" cy="247.00" r="3.7" fill="#176d65" stroke="#faf8f2" stroke-width="1"/>
+<circle cx="700.00" cy="292.00" r="17.0" fill="#193f3d" stroke="#faf8f2" stroke-width="2"/>
+<text transform="translate(700.00,292.00) rotate(0)" text-anchor="middle" y="6.8" font-size="20" font-weight="700" fill="white">N</text>
+<text transform="translate(60.00,24.00) rotate(0)" text-anchor="start" y="6.46" font-size="19" font-weight="600" fill="#176d65">FOOT</text>
+<text transform="translate(900.00,24.00) rotate(0)" text-anchor="end" y="6.46" font-size="19" font-weight="600" fill="#176d65">SCROLL</text>
+<text transform="translate(480.00,24.00) rotate(0)" text-anchor="middle" y="7.82" font-size="23" font-weight="600" fill="#193f3d">76½″  ·  retracted tip to scroll</text>
+<polyline points="328.00,113.00 425.00,96.00" fill="none" stroke="#faf8f2" stroke-width="4" />
+<polyline points="328.00,113.00 425.00,96.00" fill="none" stroke="#193f3d" stroke-width="1.6" />
+<circle cx="328.00" cy="113.00" r="4" fill="#193f3d" stroke="#faf8f2" stroke-width="1.6"/>
+<text transform="translate(433.00,96.00) rotate(0)" text-anchor="start" y="7.14" font-size="21" font-weight="700" fill="#193f3d">Check above the bridge</text>
+<polyline points="846.00,271.00 804.00,156.00" fill="none" stroke="#faf8f2" stroke-width="4" />
+<polyline points="846.00,271.00 804.00,156.00" fill="none" stroke="#193f3d" stroke-width="1.6" />
+<circle cx="846.00" cy="271.00" r="4" fill="#193f3d" stroke="#faf8f2" stroke-width="1.6"/>
+<text transform="translate(796.00,156.00) rotate(0)" text-anchor="end" y="7.14" font-size="21" font-weight="700" fill="#193f3d">Free scroll</text>
+<text transform="translate(60.00,401.00) rotate(0)" text-anchor="start" y="7.14" font-size="21" font-weight="600" fill="#193f3d">P   Endpin socket</text>
+<text transform="translate(480.00,401.00) rotate(0)" text-anchor="middle" y="7.14" font-size="21" font-weight="600" fill="#193f3d">N   Neck support</text>
+<text transform="translate(900.00,401.00) rotate(0)" text-anchor="end" y="7.14" font-size="21" font-weight="600" fill="#193f3d">A   Back panel</text>
+<circle cx="810.00" cy="337.00" r="17.0" fill="#193f3d" stroke="#faf8f2" stroke-width="2"/>
+<text transform="translate(810.00,337.00) rotate(0)" text-anchor="middle" y="6.8" font-size="20" font-weight="700" fill="white">A</text>
+</svg>

@@ -1,4 +1,310 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://walter.teitelbaum.us/feed.xml" rel="self" type="application/atom+xml" /><link href="https://walter.teitelbaum.us/" rel="alternate" type="text/html" /><updated>2026-11-17T08:18:53-08:00</updated><id>https://walter.teitelbaum.us/feed.xml</id><title type="html">Walter Teitelbaum</title><subtitle>Walter Teitelbaum is an automation and mechatronics engineer in Seattle. Explore his engineering projects, technical notes, and resume.</subtitle><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><entry><title type="html">Shedline</title><link href="https://walter.teitelbaum.us/shedline/" rel="alternate" type="text/html" title="Shedline" /><published>2026-11-17T00:00:00-08:00</published><updated>2026-11-17T00:00:00-08:00</updated><id>https://walter.teitelbaum.us/shedline</id><content type="html" xml:base="https://walter.teitelbaum.us/shedline/"><![CDATA[<p>I built Shedline to make it easier to find a good take in a long practice recording. Press record, set the phone down, and play. When you stop, Shedline marks stretches of playing, talking, and quiet on a timeline. Tap a section to hear it again.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://walter.teitelbaum.us/feed.xml" rel="self" type="application/atom+xml" /><link href="https://walter.teitelbaum.us/" rel="alternate" type="text/html" /><updated>2026-12-25T13:22:55-08:00</updated><id>https://walter.teitelbaum.us/feed.xml</id><title type="html">Walter Teitelbaum</title><subtitle>Walter Teitelbaum is an automation and mechatronics engineer in Seattle. Explore his engineering projects, technical notes, and resume.</subtitle><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><entry><title type="html">A shipping crate for my upright bass</title><link href="https://walter.teitelbaum.us/upright-bass-crate/" rel="alternate" type="text/html" title="A shipping crate for my upright bass" /><published>2026-12-25T00:00:00-08:00</published><updated>2026-12-25T00:00:00-08:00</updated><id>https://walter.teitelbaum.us/upright-bass-crate</id><content type="html" xml:base="https://walter.teitelbaum.us/upright-bass-crate/"><![CDATA[<link rel="stylesheet" href="/assets/projects/bass-crate/guide.css">
+<div class="bc" id="crate-guide">
+  <div class="bc-hero">
+    <div>
+      <p class="bc-kicker">Woodworking &nbsp; / &nbsp; <time datetime="2026-12-25">December 25, 2026</time></p>
+      <h1><a href="/upright-bass-crate/">A shipping crate for my upright bass</a></h1>
+      <p class="bc-deck">My gig bag works fine on the way to rehearsal. Put my bass in a moving container headed from Seattle to Boston and I start worrying about the bridge.</p>
+      <p>I built a plywood crate with a lift-off lid so I could see exactly where the bass was resting. A sheet of foam supports its back. Two padded cam straps keep the neck and endpin in place.</p>
+      <a class="bc-download" href="/assets/projects/bass-crate/workshop.pdf"><span aria-hidden="true">↓</span> Cut list &amp; drilling template <small>PDF</small></a>
+    </div>
+    <figure>
+      <a href="/assets/projects/bass-crate/fitting.webp"><img src="/assets/projects/bass-crate/fitting.webp" width="1260" height="1680" fetchpriority="high" alt="Walt beside the bass on a foam sheet with a block supporting its neck and pierced foam at the endpin."></a>
+      <figcaption>Test fit on the floor. The plywood under the bass becomes the back of the crate.</figcaption>
+    </figure>
+  </div>
+  <nav class="bc-nav" aria-label="In this build">
+    <a href="#fit">Check the fit</a><a href="#stock">Materials</a><a href="#cuts">Cut list</a><a href="#build">Assembly</a><a href="#drill">Screw layout</a><a href="#pack">Packing</a>
+  </nav>
+
+  <section id="fit">
+    <p class="bc-kicker">Before you cut</p>
+    <h2>Will your bass fit?</h2>
+    <div class="bc-pair bc-wide">
+      <figure>
+        <a href="/assets/projects/bass-crate/outside.svg"><img src="/assets/projects/bass-crate/outside.svg" width="1060" height="628" alt="Finished crate on three runners with three ribs across the lift-off lid. Outside dimensions are 84 11/16 inches long, 36 11/16 wide and 31 11/16 high."></a>
+        <figcaption><strong>84 11/16″ long × 36 11/16″ wide × 31 11/16″ high</strong>, including runners and ribs. The two end skins add 11/16″ to the 84″ frame.</figcaption>
+      </figure>
+      <div>
+        <p>Zip up the case you’ll use. Retract and lock the endpin. Measure tip to scroll, across the widest part of the body and from the back to the highest point. Include the tuners, bridge and anything sticking out of a pocket.</p>
+        <p>The frame gives you <strong>81″ × 33″ × 27″</strong> inside at center. Length drops to 80 21/32″ at the two foot strips. Allow at least <strong>2″ to wood</strong> everywhere, even after the padding settles.</p>
+      </div>
+    </div>
+    <div class="bc-note">
+      <h3>What about the bridge?</h3>
+      <p>The plan assumes the bridge comes off. I left mine on, kept the strings on and slipped foam between them and the fingerboard. The bridge still needs clear space above it. Check with a straightedge across the rim and allow for any padding on the lid.</p>
+      <p>If you’re considering taking the bridge or strings off, talk with a bass luthier first. Releasing string pressure can let the soundpost fall. <a href="https://gollihurmusic.com/news/shipping-an-upright-bass-its-complicated/">Gollihur Music’s shipping notes</a> cover protecting the tailpiece, strings and loose bridge.</p>
+    </div>
+    <div class="bc-fit">
+      <div>
+        <h3>Size the long cuts</h3>
+        <p>The 84″ plan allows 76½″ for the covered bass, 2¼″ at each end and two 1½″ end rails. Keep the covered width at or below 29″ and depth at or below 23″.</p>
+        <p>For a longer bass, add 7½″ to the packed length and round up to the next ½″. Change both A panels, both B panels and all four D rails together. This cutting layout works through 87½″.</p>
+      </div>
+      <div class="bc-calc" hidden>
+        <label for="covered-length">Packed length in inches</label>
+        <input id="covered-length" type="number" min="0.01" step="any" value="76.5" inputmode="decimal" aria-describedby="length-help">
+        <output for="covered-length" aria-live="polite"></output>
+        <small id="length-help">Length only. Check width, depth and clearance separately.</small>
+      </div>
+    </div>
+  </section>
+
+  <section id="stock">
+    <p class="bc-kicker">At the lumberyard</p>
+    <h2>Three sheets and nine boards</h2>
+    <div class="bc-pair bc-stock">
+      <div>
+        <h3>Wood &amp; hardware</h3>
+        <ul>
+          <li><strong>3 sheets</strong> of ⅜″ CDX plywood, 48″ × 96″. The drawings use 11/32″ actual thickness.</li>
+          <li><strong>8 kiln-dried SPF 2×4s</strong>, each 96″ long and 1½″ × 3½″ across.</li>
+          <li><strong>1 kiln-dried 2×3</strong>, 96″ long and 1½″ × 2½″ across. Pick straight, dry, untreated stock.</li>
+          <li><strong>214 flat-head wood screws</strong>, #8 × 1¼″, and wood glue. The layout uses 210 screws.</li>
+        </ul>
+        <h3>Tools</h3>
+        <p>I cut the sheets with a cordless circular saw and a metal guide clamped to the plywood. You’ll also need clamps, a tape measure, pencil, square, straightedge, drill/driver, pilot and clearance bits, a ⅜″ bit, hand saw, round file, sandpaper and a serrated knife for foam.</p>
+        <h3>For the bass</h3>
+        <p>A padded soft case, spare upholstery foam, clean soft cloth and two padded 1″ × 6′ cam straps with plain webbing tails and buckle sleeves. If buying foam, the plan starts with about 48″ × 72″ × 2″ of firm foam plus softer scraps.</p>
+        <p>I also used pillows, soft blankets, contractor bags and a few desiccant packets. Set aside separate rated cargo restraints and edge protectors for the crate.</p>
+      </div>
+      <figure>
+        <a href="/assets/projects/bass-crate/bench.webp"><img src="/assets/projects/bass-crate/bench.webp" width="1260" height="1678" loading="lazy" alt="Plywood placed on framing at the workbench beside drills, clamps and wood glue. Lettered boards are stacked to the right."></a>
+        <figcaption>The lumber beside the bench is marked by letter. Label each piece as you cut it, especially the similar-looking crosspieces.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="cuts">
+    <p class="bc-kicker">Cut list &nbsp; / &nbsp; 84″ frame</p>
+    <h2>Where the 32 pieces go</h2>
+    <div class="bc-pair bc-parts">
+      <figure>
+        <a href="/assets/projects/bass-crate/exploded.svg"><img src="/assets/projects/bass-crate/exploded.svg" width="1170" height="1490" loading="lazy" alt="Exploded isometric of the lid and G ribs, B sides with D rails and F posts, C ends with E rails, K strips at the foot, rear A with J backers and H runners."></a>
+        <figcaption>Foot at left, scroll at right. Select any drawing to enlarge it.</figcaption>
+      </figure>
+      <div>
+        <table>
+          <caption>Finished cuts, in inches</caption>
+          <thead><tr><th>ID</th><th>Part</th><th>Qty.</th><th>Cut</th></tr></thead>
+          <tbody>
+            <tr><th colspan="4" scope="rowgroup">CDX plywood</th></tr>
+            <tr><th scope="row">A</th><td>Back and lid</td><td>2</td><td>84 × 36</td></tr>
+            <tr><th scope="row">B</th><td>Side</td><td>2</td><td>84 × 23</td></tr>
+            <tr><th scope="row">C</th><td>End half</td><td>4</td><td>36 × 11½</td></tr>
+            <tr><th scope="row">K</th><td>Foot strip</td><td>2</td><td>8 × 26</td></tr>
+          </tbody>
+          <tbody>
+            <tr><th colspan="4" scope="rowgroup">2×4</th></tr>
+            <tr><th scope="row">D</th><td>Long rail</td><td>4</td><td>84</td></tr>
+            <tr><th scope="row">E</th><td>End rail</td><td>6</td><td>33</td></tr>
+            <tr><th scope="row">F</th><td>Corner post</td><td>4</td><td>20</td></tr>
+            <tr><th scope="row">G</th><td>Lid rib</td><td>3</td><td>29</td></tr>
+            <tr><th scope="row">J</th><td>Strap backer</td><td>2</td><td>8</td></tr>
+          </tbody>
+          <tbody>
+            <tr><th colspan="4" scope="rowgroup">2×3</th></tr>
+            <tr><th scope="row">H</th><td>Rear runner</td><td>3</td><td>31</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <h3 class="bc-sub">Break down the plywood</h3>
+    <p>Make a test cut on scrap to find the distance from the edge of the saw’s shoe to the blade. Offset the track by that amount. The drawings allow a ⅛″ kerf, the strip the blade turns into sawdust. Keep it on the waste side.</p>
+    <p>Support both sides of the cut. Clamp the sheet and guide, remove the battery before setting blade depth and check the guard. Set the blade about ⅛″ beyond the work. Use eye, hearing and dust protection. Review <a href="https://www.ccohs.ca/oshanswers/safety_haz/power_tools/saw_circ.html">circular saw safety</a> before starting.</p>
+    <div class="bc-pair bc-maps">
+      <figure>
+        <h4>Sheets 1 and 2 <span>Cut each this way</span></h4>
+        <a href="/assets/projects/bass-crate/sheets-1-2.svg"><img src="/assets/projects/bass-crate/sheets-1-2.svg" width="960" height="548" loading="lazy" alt="Each sheet yields one A, two C halves and one K strip cut from the tail beside A."></a>
+        <figcaption>Rip a 36″ strip lengthwise. Cut A to 84″ and take K from the short tail. Rip the long remainder to 11½″ and crosscut two 36″ C halves.</figcaption>
+      </figure>
+      <figure>
+        <h4>Sheet 3 <span>Both long sides</span></h4>
+        <a href="/assets/projects/bass-crate/sheet-3.svg"><img src="/assets/projects/bass-crate/sheet-3.svg" width="960" height="548" loading="lazy" alt="Two parallel B pieces, 84 by 23 inches, with offcuts at the ends and along the edge."></a>
+        <figcaption>Rip two 23″ strips and cut each to 84″. Keep the factory edges on matching sides. Save a scrap to practice cutting the strap slots.</figcaption>
+      </figure>
+    </div>
+    <h3 class="bc-sub">Cut the framing flat</h3>
+    <p>Start with full 96″ boards. The tightest cuts use 95″ before saw kerfs. Clamp short pieces and finish with a hand saw.</p>
+    <ul class="bc-boards">
+      <li><b>2×4s &nbsp; 1–2</b><span>One D (84″) and one J (8″) from each</span></li>
+      <li><b>2×4s &nbsp; 3–4</b><span>One D (84″) from each</span></li>
+      <li><b>2×4s &nbsp; 5–7</b><span>Two E (33″) and one G (29″) from each</span></li>
+      <li><b>2×4 &nbsp; 8</b><span>Four F (20″)</span></li>
+      <li><b>2×3 &nbsp; 9</b><span>Three H (31″)</span></li>
+    </ul>
+  </section>
+
+  <section id="build">
+    <p class="bc-kicker">Assembly</p>
+    <h2>From flat panels to a box</h2>
+    <p>Mark the endpin end <strong>foot</strong> on both A panels. Call the panel under the bass the <strong>back</strong> and the removable one the <strong>lid</strong>. Mark the 18″ centerline down the back.</p>
+    <p>Clamp each joint square. Drill clearance holes through the plywood and pilot holes the diameter of the screw’s solid core in the framing. Glue permanent joints and seat the screw heads flush. <strong>Leave the lid joint dry.</strong></p>
+    <details id="drill">
+      <summary>Where do the 210 screws go?</summary>
+      <p>All dimensions below are in inches. Measure length from the foot, width from one side of the 36″ frame and depth from the inside face of the back. Drive from the plywood into solid wood. Check for crossing screws and protruding tips.</p>
+      <p><strong>Long rows</strong> use 2, 10, 18, 26, 34, 42, 50, 58, 66, 74 and 82. For longer frames, space 11 holes evenly between marks 2″ from each end.</p>
+      <table>
+        <thead><tr><th>Joint</th><th>Hole centers</th><th>Qty.</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">B → D, F</th><td>Long row ¾ from each long edge of B. For F, come in 1¾ from each end and drill at depths 5, 13½ and 22.</td><td>56</td></tr>
+          <tr><th scope="row">C → E, F</th><td>For E, use widths 6, 14, 22 and 30 at depths 2¾, 12¾, 14¼ and 24¼. For F, come in ¾ from each side at depths 6, 10, 17 and 21.</td><td>48</td></tr>
+          <tr><th scope="row">A → D, E</th><td>Inset ¾ all around. One long row per D and four screws per end at widths 6, 14, 22 and 30. Skip the middle E. That’s 30 per panel.</td><td>60</td></tr>
+          <tr><th scope="row">A → G, H</th><td>Drive from inside. Center five evenly along each piece, starting and ending 2 from its ends.</td><td>30</td></tr>
+          <tr><th scope="row">A → J</th><td>Drive four per block from inside, 1 from each short end and ¾ from each long edge.</td><td>8</td></tr>
+          <tr><th scope="row">K → E</th><td>On each strip’s centerline, use depths 1¾, 12½, 14½ and 25¼.</td><td>8</td></tr>
+        </tbody>
+      </table>
+      <a href="/assets/projects/bass-crate/workshop.pdf#page=2">Print the screw layout</a>
+    </details>
+    <div class="bc-step">
+      <div>
+        <h3><span>01</span>Mark the bass supports</h3>
+        <p>Lay the back flat. With the bass in its case, put broad foam under both bouts, the wide parts of the body. Center the bass on the panel. The plan puts the retracted tip 3¾″ from the foot. Check the scroll and every tuner for 2″ of clearance.</p>
+        <p>Mark the fixed endpin socket <strong>P</strong> and a point on the neck <strong>N</strong> on the centerline. Record each distance from the foot and the gap from the plywood to the underside of the case there. Use your measurements for the slots and foam. Check that the blocks at these marks will clear the runners in step 6. Take the bass away before drilling.</p>
+      </div>
+      <figure>
+        <a href="/assets/projects/bass-crate/profile.svg"><img src="/assets/projects/bass-crate/profile.svg" width="960" height="435" loading="lazy" alt="Center section through the closed crate. The foam carries the back and supports the sloping neck, with open space above the bridge and below the scroll."></a>
+        <figcaption>Side view with the case cut away. Measure P and N with the body supported. The bass outline and pad heights are illustrative.</figcaption>
+      </figure>
+    </div>
+    <div class="bc-step">
+      <div>
+        <h3><span>02</span>Build two long sides</h3>
+        <p>Lay two D rails on their wide faces with a 20″ gap. Fit an F post between them at each end, flush with the ends of D. Center B on top. It overlaps each rail by 1½″ and leaves 2″ showing at both long edges. Glue and screw B to the frame.</p>
+      </div>
+      <figure>
+        <a href="/assets/projects/bass-crate/side.svg"><img src="/assets/projects/bass-crate/side.svg" width="964" height="417" loading="lazy" alt="Inside of an 84 by 27 inch side, with a 23 inch skin B over D rails and F posts."></a>
+        <figcaption>Inside view. Dashes mark the plywood edges. The dots show where to drive screws from outside.</figcaption>
+      </figure>
+    </div>
+    <div class="bc-step">
+      <div>
+        <h3><span>03</span>Make the two ends</h3>
+        <p>Lay three E rails flat with their centers 1¾″, 13½″ and 25¼″ from the back edge of the frame. Center two C halves over them, leaving a 1½″ overhang at each side and 2″ of frame showing at the back and lid.</p>
+        <p>Butt the plywood edges on the middle E. Fasten both halves with a screw row ¾″ to either side of that seam. Leave the overhangs free for now.</p>
+      </div>
+      <figure>
+        <a href="/assets/projects/bass-crate/end.svg"><img src="/assets/projects/bass-crate/end.svg" width="556" height="471" loading="lazy" alt="Two plywood halves over three end rails. Eight open holes at the sides line up with the posts when the box is assembled."></a>
+        <figcaption>The open circles are the screws into F. Save them for the next step.</figcaption>
+      </figure>
+    </div>
+    <div class="bc-step">
+      <div>
+        <h3><span>04</span>Square up the shell</h3>
+        <p>With a helper, stand the walls on their lid edges, plywood out. Slide the E rails between the sides. Line up the outer E rails with D and clamp the corners.</p>
+        <p>Measure corner to corner both ways on the bare 84″ × 36″ frame, excluding plywood. Both diagonals should read about <strong>91.39″</strong>. When they match, fasten the C overhangs into F. Lay the back on to check the fit before the glue sets.</p>
+      </div>
+      <figure>
+        <a href="/assets/projects/bass-crate/corners.svg"><img src="/assets/projects/bass-crate/corners.svg" width="960" height="540" loading="lazy" alt="Green end assemblies slide between the two side frames. C extends over the ends of the posts."></a>
+        <figcaption>The overhang on C covers the 1½″ end face of F at each corner.</figcaption>
+      </figure>
+    </div>
+    <div class="bc-step">
+      <div>
+        <h3><span>05</span>Cut four strap slots</h3>
+        <p>On the back only, center a pair of slots at P and another at N. Keep P at least 3½″ from the foot. Run the slots lengthwise with their centers 2¼″ on either side of the panel centerline, 4½″ apart. Finished size is ⅜″ × 1¾″.</p>
+        <p>Clamp scrap underneath. Drill ⅜″ end holes 1⅜″ apart on center, then relief holes between them. Join the holes with a small hand saw or round file. Smooth both faces and test with loose webbing.</p>
+      </div>
+      <figure>
+        <a href="/assets/projects/bass-crate/slots.svg"><img src="/assets/projects/bass-crate/slots.svg" width="900" height="460" loading="lazy" alt="Pair of slots 4½ inches apart on center. A section shows the strap passing down through A, around solid J and back inside."></a>
+        <figcaption><a href="/assets/projects/bass-crate/workshop.pdf#page=3">Print the slot template</a> at actual size on US Letter. Check that both reference bars measure 2″. Leave J and the lid solid.</figcaption>
+      </figure>
+    </div>
+    <div class="bc-step">
+      <div>
+        <h3><span>06</span>Add the outside supports</h3>
+        <p>Round the edges of J where the strap bears. Place each block flat lengthwise on the outside centerline. Center one on N. At P, shift the block toward the scroll as needed to keep its foot end at least 2″ from the end of A.</p>
+        <p>Stand the three H runners on their 1½″ edges across the back. Lay the three G ribs flat across the lid. Center each across its panel at 14″, 42″ and 70″ from the foot. On longer versions use 14″ from each end and the midpoint.</p>
+        <p>Leave 1″ between J and H. If you move a runner, move the matching rib too. Glue the pieces and screw from inside A.</p>
+      </div>
+      <figure>
+        <a href="/assets/projects/bass-crate/rear.svg"><img src="/assets/projects/bass-crate/rear.svg" width="1020" height="580" loading="lazy" alt="Rear panel from outside. Example P and N marks sit on the centerline. Three H runners are 14, 42 and 70 inches from the foot."></a>
+        <a href="/assets/projects/bass-crate/back.svg"><img src="/assets/projects/bass-crate/back.svg" width="900" height="532" loading="lazy" alt="Inverted shell with the back facing up. Three runners H stand higher than the two orange strap backers J."></a>
+        <figcaption>Both views look at the outside of the back. The dots mark screw locations on the inside. H stands 2½″ proud, leaving space beneath each 1½″ backer and its webbing.</figcaption>
+      </figure>
+    </div>
+    <div class="bc-step">
+      <div>
+        <h3><span>07</span>Thread the straps and fit the back</h3>
+        <p>From the inside, feed the plain tail down one slot, around the outside of J and up the other slot. Repeat at the other station. Keep the webbing flat and leave both buckles inside.</p>
+        <p>Tuck the straps in. Set the back on the inverted walls with H up. Glue and screw A to D and the two outer end rails it meets. With help, turn the empty box onto its runners.</p>
+        <p>Dry-fit the two K strips inside the foot wall. Center them at 11″ and 25″ across, with ½″ clear at the back and lid. Screw each strip to all three E rails.</p>
+      </div>
+      <figure>
+        <a href="/assets/projects/bass-crate/foot.svg"><img src="/assets/projects/bass-crate/foot.svg" width="620" height="494" loading="lazy" alt="Inside the foot wall. Two 8 by 26 inch strips leave a 6 inch channel in the middle and 7 inches at the sides."></a>
+        <figcaption>The center gap between the K strips lines up with the endpin.</figcaption>
+      </figure>
+    </div>
+    <div class="bc-step">
+      <div>
+        <h3><span>08</span>Test the lid while it’s empty</h3>
+        <p>Set the second A panel on top, ribs out. Match the foot marks, predrill the perimeter and circle the 30 removable screw positions. Leave the lid unglued so you can open it at the other end of the move.</p>
+        <p>Lift it off again. Check for stray screw tips, smooth any sharp edges and vacuum out the box. Let the glue cure and air out before the bass goes in.</p>
+      </div>
+      <figure>
+        <a href="/assets/projects/bass-crate/lid.svg"><img src="/assets/projects/bass-crate/lid.svg" width="940" height="618" loading="lazy" alt="Removable green lid A with ribs G facing out and 30 perimeter screw positions above the open crate."></a>
+        <figcaption>Only the perimeter screws come out. The three G ribs stay on the lid.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="pack">
+    <p class="bc-kicker">Packing day</p>
+    <h2>Let the foam carry the bass</h2>
+    <p>I had room to lay the crate flat in my PODS container. With the bass on its back, I could support the body over a broad area and use the straps to limit movement. I didn’t want the neck and endpin holding the whole instrument up.</p>
+    <figure class="bc-cutaway">
+      <a href="/assets/projects/bass-crate/packing.svg"><img src="/assets/projects/bass-crate/packing.svg" width="980" height="612" loading="lazy" alt="Top cutaway with the endpin at left. An upholstery foam sheet supports the body and a block supports the neck. Two padded cam straps, pierced foam at the endpin, foam below the strings and soft fill surround the bass."></a>
+      <figcaption>The lid is off and the padded case is cut away so you can see the supports. Fit the foam to your instrument.</figcaption>
+    </figure>
+    <div class="bc-pair bc-photo">
+      <div>
+        <h3>Support the back and neck first</h3>
+        <p>I used a sheet of spare upholstery foam under the body and a block under the neck. With the cam straps loose, check that the body sits still and the block just meets the neck. The scroll and tuning machines should float clear of the wood.</p>
+        <p>To shape the block, measure from A to the underside of the supported neck at N and 3″ to each side along the neck. Trim the top to those three heights. Account for the case and the way the foam compresses.</p>
+        <details>
+          <summary>How tall should the neck block be?</summary>
+          <p>The plan starts with four 8″ × 6″ × 2″ firm foam layers in a cloth sleeve. That makes an 8″ base. With a 9″ gap at N, you’d need about 1″ of softer foam there. Subtract your base height from each of the three measurements and taper the top layer to match. Use a shorter base if needed.</p>
+          <p>Leave a path under the block for the webbing. Build soft sides above string height and recess the foam cap to clear the fingerboard and strings.</p>
+        </details>
+        <h3>Keep the webbing off the finish</h3>
+        <p>I cut a hole through several small sheets of foam and slipped the endpin through them. The foam made a buffer between the strap and the bottom of the bass. Leave the locking screw, tailgut and pin tip clear.</p>
+        <p>With the bass in its padded case, I secured one cam strap at the endpin and one at the neck. Keep the hardware padded and off to the side. Take up slack with your fingertips. Stop if the neck shifts, the foam collapses or the pin tilts. Never cinch down on the shaft, strings or fingerboard.</p>
+      </div>
+      <figure>
+        <a href="/assets/projects/bass-crate/endpin.webp"><img src="/assets/projects/bass-crate/endpin.webp" width="1260" height="1678" loading="lazy" alt="Close view of the protruding black endpin, green padded case, orange cam strap and a slot through the back panel."></a>
+        <figcaption>The endpin end, looking down beside the case. The orange webbing belongs to one of the two internal cam straps.</figcaption>
+      </figure>
+    </div>
+    <div class="bc-pair bc-photo bc-fill">
+      <figure>
+        <a href="/assets/projects/bass-crate/packed.webp"><img src="/assets/projects/bass-crate/packed.webp" width="1260" height="1678" loading="lazy" alt="The green soft case lying flat, with bagged bedding along the sides, foam around the neck strap and both K strips visible at the foot."></a>
+        <figcaption>With the back supported and the two straps in place, I filled the gaps around the case.</figcaption>
+      </figure>
+      <div>
+        <h3>Fill around the edges</h3>
+        <p>Once I’d checked that the back was still resting on the foam, I tucked pillows and soft blankets in contractor bags along the sides and around the bottom of the bass. I also put a few desiccant packets in the crate to help with moisture in transit.</p>
+        <p>Keep the space over the bridge and the face of the bass clear. Put away loose accessories, cover the buckles and secure any extra webbing.</p>
+        <h3>Give the lid one last test</h3>
+        <p>With a helper, check for rocking or sliding. Lay a straightedge across the rim over the bridge, then lower the lid. It should sit flush under its own weight. If it rocks, lift it off and find out what’s in the way. Never use the screws to pull it down against the bass.</p>
+        <p>Once it sits flat, install the 30 screws in the marked holes.</p>
+      </div>
+    </div>
+  </section>
+  <section id="move">
+    <p class="bc-kicker">Seattle to Boston</p>
+    <h2>Into the moving container</h2>
+    <p>The plans put the empty crate at roughly <strong>150–190 lb</strong>, depending on the lumber. Measure the doors and rehearse the route with the empty box. Use a crew and rated moving equipment. Never lift by the lid ribs or straps.</p>
+    <figure class="bc-last">
+      <a href="/assets/projects/bass-crate/loaded.webp"><img src="/assets/projects/bass-crate/loaded.webp" width="1680" height="1262" loading="lazy" alt="Closed plywood crate lying flat at the back of the PODS container, with three lid ribs and a yellow strap across the side."></a>
+      <figcaption>I used one yellow ratchet strap to secure the closed crate to the back of my PODS container. Both cam straps are inside with the bass.</figcaption>
+    </figure>
+    <p>This is a box for a dry, secured move. It has no tested drop, freight or stacking rating. Keep it on all three runners and leave the lid clear. Follow <a href="https://www.pods.com/resource-center/packing-and-loading-tips">your container provider’s loading guidance</a> and use rated anchors, restraints and edge protection suited to your load. The photo shows my setup. It can’t tell you how many straps your load needs.</p>
+    <p>At the other end, open the crate flat. If the bass is cold, give it time to warm up gradually in its case. Have the bridge and soundpost checked before tuning.</p>
+    <div class="bc-tail"><a href="/assets/projects/bass-crate/workshop.pdf">Download the three shop sheets ↓</a><a href="#crate-guide">Back to the top ↑</a></div>
+  </section>
+</div>
+<script defer src="/assets/projects/bass-crate/guide.js"></script>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[Build an upright bass shipping crate with three sheets of plywood. Includes dimensioned drawings, a printable cut list, a strap slot template and packing photos.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://walter.teitelbaum.us/assets/projects/bass-crate/cover.jpg" /><media:content medium="image" url="https://walter.teitelbaum.us/assets/projects/bass-crate/cover.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Shedline</title><link href="https://walter.teitelbaum.us/shedline/" rel="alternate" type="text/html" title="Shedline" /><published>2026-11-17T00:00:00-08:00</published><updated>2026-11-17T00:00:00-08:00</updated><id>https://walter.teitelbaum.us/shedline</id><content type="html" xml:base="https://walter.teitelbaum.us/shedline/"><![CDATA[<p>I built Shedline to make it easier to find a good take in a long practice recording. Press record, set the phone down, and play. When you stop, Shedline marks stretches of playing, talking, and quiet on a timeline. Tap a section to hear it again.</p>
 
 <p>You can name a piece or correct a label as you listen. The practice log adds up playing time by instrument and piece. Recording and analysis both happen on the phone, so you can use it without an account or a connection.</p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[Record a practice session, replay a take, and track playing time by instrument and piece. Recording and analysis run on the phone.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://walter.teitelbaum.us/assets/images/project-cards/shedline.png" /><media:content medium="image" url="https://walter.teitelbaum.us/assets/images/project-cards/shedline.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">SpinLab XR: Rotor Balancing in Virtual Reality</title><link href="https://walter.teitelbaum.us/2026/10/18/spinlab-xr/" rel="alternate" type="text/html" title="SpinLab XR: Rotor Balancing in Virtual Reality" /><published>2026-10-18T00:00:00-07:00</published><updated>2026-10-18T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2026/10/18/spinlab-xr</id><content type="html" xml:base="https://walter.teitelbaum.us/2026/10/18/spinlab-xr/"><![CDATA[<p>An off-center mass can make a spinning assembly shake. Correcting it takes more
 than adding a weight: you need to measure the vibration, understand its timing,
@@ -278,7 +584,56 @@ Loop pressure drop: (Kpipe + Kvalve/z²) Q², for z &gt; 0</pre>
 
 <p>The selected 240-second demo took 8.43 wall seconds on the Windows workstation. Its observed process peaks met the chosen laptop budget, with monitoring limits documented; this is not a hard-real-time claim. The <a href="https://github.com/jewbee2000/virtual-thermal-fluid-lab/releases/tag/v0.1.0">source and release</a> include reproduction commands and the full evidence.</p>
 
-<p>Physical validation remains <strong>NOT_STARTED</strong>. The lumped thermal model omits fluid travel-time delays, local gradients, phase change, and pump dissipation. The next experiment is an indicator-only Pico capture of acquisition, arming, latching, reconnects, and timing, followed by measured water-loop experiments with separate holdout runs.</p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[Inside Virtual Thermal Fluid Lab: deterministic simulation, portable embedded control, fault scenarios, verified results, and an inspectable replay.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://walter.teitelbaum.us/assets/projects/virtual-thermal-fluid-lab/nominal.png" /><media:content medium="image" url="https://walter.teitelbaum.us/assets/projects/virtual-thermal-fluid-lab/nominal.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">FixtureForge: Checking Tool Access in CAD</title><link href="https://walter.teitelbaum.us/2026/10/04/fixtureforge/" rel="alternate" type="text/html" title="FixtureForge: Checking Tool Access in CAD" /><published>2026-10-04T00:00:00-07:00</published><updated>2026-10-04T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2026/10/04/fixtureforge</id><content type="html" xml:base="https://walter.teitelbaum.us/2026/10/04/fixtureforge/"><![CDATA[<p>A part can fit inside a fixture while leaving no route for a screwdriver or connector to reach it. <a href="https://github.com/jewbee2000/fixtureforge">FixtureForge</a> checks that narrower assembly question: can a simplified tool follow a specified straight path without intersecting the parts around it?</p>
+<p>Physical validation remains <strong>NOT_STARTED</strong>. The lumped thermal model omits fluid travel-time delays, local gradients, phase change, and pump dissipation. The next experiment is an indicator-only Pico capture of acquisition, arming, latching, reconnects, and timing, followed by measured water-loop experiments with separate holdout runs.</p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[Inside Virtual Thermal Fluid Lab: deterministic simulation, portable embedded control, fault scenarios, verified results, and an inspectable replay.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://walter.teitelbaum.us/assets/projects/virtual-thermal-fluid-lab/nominal.png" /><media:content medium="image" url="https://walter.teitelbaum.us/assets/projects/virtual-thermal-fluid-lab/nominal.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">AbyssBench: Checking Controller Timing</title><link href="https://walter.teitelbaum.us/2026/10/04/abyssbench/" rel="alternate" type="text/html" title="AbyssBench: Checking Controller Timing" /><published>2026-10-04T00:00:00-07:00</published><updated>2026-10-04T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2026/10/04/abyssbench</id><content type="html" xml:base="https://walter.teitelbaum.us/2026/10/04/abyssbench/"><![CDATA[<p>A controller can issue the right command while the machine continues doing the wrong thing. <a href="https://github.com/jewbee2000/abyssbench">AbyssBench</a> explores that distinction: when a sensor reading becomes stale or an actuator stops responding, did the controller issue the required response before its deadline—and does the recorded evidence actually establish that?</p>
+
+<p>I see it as a small tool for engineers developing control logic or reviewing test logs. It combines pytest with <a href="https://github.com/nickovic/rtamt">RTAMT</a>, an existing temporal monitoring library. Its contribution is the surrounding workflow: explicit timing rules, repeatable traces, and evidence that keeps commands separate from measured behavior.</p>
+
+<h2 id="how-it-is-used">How it is used</h2>
+
+<p>I would start with the <a href="https://github.com/jewbee2000/abyssbench#try-it-locally-powershell-python-312">installation and offline demo</a>. The <a href="https://github.com/jewbee2000/abyssbench/blob/main/docs/API.md">public API walkthrough</a> offers two starting points: import a supported JSONL or explicitly mapped CSV trace, or supply a trusted Python controller to the example simulator. Define acceptable ranges, measurement age, response deadlines, and prohibited transitions; run the check; then inspect each rule’s verdict and supporting events. Incomplete observation windows remain inconclusive. A recent packet carrying an old measurement does not become fresh just because it arrived recently.</p>
+
+<h2 id="a-small-example">A small example</h2>
+
+<p>The pump-and-valve example makes the distinction visible. The simulated valve sticks closed at 500 milliseconds. At 1,010 milliseconds, the controller detects the persistent mismatch and issues pump-off and valve-open commands. The valve remains closed. The response check can pass because the required commands were issued; that says nothing about mechanical recovery.</p>
+
+<figure class="experiment-figure">
+  <a href="/assets/files/agentic-engineering/abyss-timing.png"><img src="/assets/files/agentic-engineering/abyss-timing.png" alt="Simulation timeline: a valve sticks at 500 milliseconds and the controller issues safe commands at 1,010 milliseconds while the valve remains closed." loading="lazy" width="1920" height="1120" /></a>
+  <figcaption>Recorded simulation events: commanded and actual valve positions remain separate.</figcaption>
+</figure>
+
+<h2 id="validation-and-limits">Validation and limits</h2>
+
+<p>The original release passed 116 tests. The publication review nevertheless found two edge cases: a single observation could crash the monitor, and a command preceding a fault at the same timestamp could incorrectly satisfy its response rule. Both were repaired; the publication audit passed <strong>124 tests</strong>. The <a href="https://github.com/jewbee2000/abyssbench/blob/main/evidence/publication-audit/README.md">audit preserves the failing cases</a>.</p>
+
+<p>The tool supports one clock and trusted controller callbacks; its fluid model is uncalibrated, with no hardware validation. A real trace and an independent engineer’s trial are the next useful tests.</p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[Replay controller events and check whether the recorded response satisfies an explicit timing contract. Part of Walter Teitelbaum's two-day AI engineering experiment.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/abyss-timing.png" /><media:content medium="image" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/abyss-timing.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">DriverForge: Testing Instrument Drivers Without Hardware</title><link href="https://walter.teitelbaum.us/2026/10/04/driverforge/" rel="alternate" type="text/html" title="DriverForge: Testing Instrument Drivers Without Hardware" /><published>2026-10-04T00:00:00-07:00</published><updated>2026-10-04T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2026/10/04/driverforge</id><content type="html" xml:base="https://walter.teitelbaum.us/2026/10/04/driverforge/"><![CDATA[<p>An instrument driver translates between software and a physical device. That translation can fail even when a response looks perfectly reasonable. For <a href="https://github.com/jewbee2000/driverforge">DriverForge</a>, I asked Codex to investigate a useful addition to existing instrument libraries, establish acceptance checks, and preserve failed examples.</p>
+
+<p>The result is a small Python tool for engineers maintaining instrument drivers, particularly when the hardware is unavailable in continuous integration. It supplies a simulated communication channel, controlled faults, and reports showing the exact bytes exchanged alongside the expected and observed results.</p>
+
+<h2 id="how-it-is-used">How it is used</h2>
+
+<p>The workflow starts with an explicit protocol contract and expected readings. An engineer connects a driver to the test transport, schedules faults such as fragmented responses or timeouts, then inspects the resulting HTML or JSON report. The <a href="https://github.com/jewbee2000/driverforge/blob/main/docs/PUBLIC_API.md">public API</a> also provides a pytest fixture. One integration uses an unchanged PyMeasure Agilent34410A driver through its existing adapter interface. <a href="https://pymeasure.readthedocs.io/en/stable/dev/adding_instruments/tests.html">PyMeasure already supports protocol testing</a>; DriverForge’s contribution is the reusable fault schedules and detailed diagnostic records.</p>
+
+<p>After following the <a href="https://github.com/jewbee2000/driverforge#install-and-demonstrate">installation instructions</a> and activating the environment, run:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>python -m driverforge demo --offline --output artifacts/demo
+</code></pre></div></div>
+
+<p>Open <code class="language-plaintext highlighter-rouge">artifacts/demo/report.html</code> to explore the evidence.</p>
+
+<h2 id="a-small-example">A small example</h2>
+
+<p>One example makes the purpose concrete. A deliberately broken reference driver interprets hexadecimal <code class="language-plaintext highlighter-rouge">FB2E</code> as an unsigned temperature value, producing <strong>643.02 °C</strong> instead of <strong>−12.34 °C</strong>. The report preserves the response bytes and the incorrect interpretation, making the mistake traceable.</p>
+
+<figure class="experiment-figure compact">
+  <a href="/assets/files/agentic-engineering/driver-signed-failure.png"><img src="/assets/files/agentic-engineering/driver-signed-failure.png" alt="DriverForge report showing expected minus 12.34 degrees Celsius and observed 643.02 after a deliberately incorrect unsigned decode." loading="lazy" width="755" height="1060" /></a>
+  <figcaption>A seeded decoding defect under synthetic replay; no hardware measurement is involved.</figcaption>
+</figure>
+
+<h2 id="validation-and-limits">Validation and limits</h2>
+
+<p>The publication audit passed <strong>100 tests</strong>. That includes six regressions added during publication review after discovering that report comparison missed changes to completion status and source evidence. Separately, the offline demo passes 39 reference cases and rejects six deliberately introduced defects.</p>
+
+<p>I would treat this as a starting point for driver development. No physical instruments or independent practitioners have validated it. The reference protocols are fictional, Windows/Python 3.12 is the verified environment, and two synthetic fault cases still fail the upstream integration’s stated consumer contract. Those failures remain visible in the <a href="https://github.com/jewbee2000/driverforge/tree/main/evidence/article-audit">audit evidence</a>.</p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[A small Python tool for replaying protocol faults and inspecting how an instrument driver responds. Part of Walter Teitelbaum's two-day AI engineering experiment.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/driver-signed-failure.png" /><media:content medium="image" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/driver-signed-failure.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">FixtureForge: Checking Tool Access in CAD</title><link href="https://walter.teitelbaum.us/2026/10/04/fixtureforge/" rel="alternate" type="text/html" title="FixtureForge: Checking Tool Access in CAD" /><published>2026-10-04T00:00:00-07:00</published><updated>2026-10-04T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2026/10/04/fixtureforge</id><content type="html" xml:base="https://walter.teitelbaum.us/2026/10/04/fixtureforge/"><![CDATA[<p>A part can fit inside a fixture while leaving no route for a screwdriver or connector to reach it. <a href="https://github.com/jewbee2000/fixtureforge">FixtureForge</a> checks that narrower assembly question: can a simplified tool follow a specified straight path without intersecting the parts around it?</p>
 
 <p>I see this as a small, inspectable integration of existing CAD tools. CadQuery supplies the geometric operations; FixtureForge adds an input contract, repeatable checks, and reports identifying the obstructing part. Its <a href="https://github.com/jewbee2000/fixtureforge/blob/main/docs/BASELINE.md">comparison with CadQuery, build123d, and CADCLAW</a> illustrates why checking only the starting and ending positions can miss an obstacle in between.</p>
 
@@ -331,56 +686,7 @@ Loop pressure drop: (Kpipe + Kvalve/z²) Q², for z &gt; 0</pre>
 
 <p>The publication audit passed <strong>278 tests</strong>, up from 270 after repairs to local-unit interpretation and process output limits. The <a href="https://github.com/jewbee2000/rfq-fuzz/tree/main/evidence/publication-code-audit">audit records</a> preserve that distinction.</p>
 
-<p>Its 145 validated core packets are development cases, with no holdout. The tool supports three finite geometry families, and its geometry checks share the OCCT kernel. It does not establish general drawing-review accuracy or approve manufacture. I see its potential in making regressions explainable; independent engineering use is still needed to assess its value.</p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[Compare reviewer behavior on controlled CAD and drawing packages, with evidence for each changed finding. Part of Walter Teitelbaum's two-day AI engineering experiment.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/rfq-plate.png" /><media:content medium="image" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/rfq-plate.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">AbyssBench: Checking Controller Timing</title><link href="https://walter.teitelbaum.us/2026/10/04/abyssbench/" rel="alternate" type="text/html" title="AbyssBench: Checking Controller Timing" /><published>2026-10-04T00:00:00-07:00</published><updated>2026-10-04T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2026/10/04/abyssbench</id><content type="html" xml:base="https://walter.teitelbaum.us/2026/10/04/abyssbench/"><![CDATA[<p>A controller can issue the right command while the machine continues doing the wrong thing. <a href="https://github.com/jewbee2000/abyssbench">AbyssBench</a> explores that distinction: when a sensor reading becomes stale or an actuator stops responding, did the controller issue the required response before its deadline—and does the recorded evidence actually establish that?</p>
-
-<p>I see it as a small tool for engineers developing control logic or reviewing test logs. It combines pytest with <a href="https://github.com/nickovic/rtamt">RTAMT</a>, an existing temporal monitoring library. Its contribution is the surrounding workflow: explicit timing rules, repeatable traces, and evidence that keeps commands separate from measured behavior.</p>
-
-<h2 id="how-it-is-used">How it is used</h2>
-
-<p>I would start with the <a href="https://github.com/jewbee2000/abyssbench#try-it-locally-powershell-python-312">installation and offline demo</a>. The <a href="https://github.com/jewbee2000/abyssbench/blob/main/docs/API.md">public API walkthrough</a> offers two starting points: import a supported JSONL or explicitly mapped CSV trace, or supply a trusted Python controller to the example simulator. Define acceptable ranges, measurement age, response deadlines, and prohibited transitions; run the check; then inspect each rule’s verdict and supporting events. Incomplete observation windows remain inconclusive. A recent packet carrying an old measurement does not become fresh just because it arrived recently.</p>
-
-<h2 id="a-small-example">A small example</h2>
-
-<p>The pump-and-valve example makes the distinction visible. The simulated valve sticks closed at 500 milliseconds. At 1,010 milliseconds, the controller detects the persistent mismatch and issues pump-off and valve-open commands. The valve remains closed. The response check can pass because the required commands were issued; that says nothing about mechanical recovery.</p>
-
-<figure class="experiment-figure">
-  <a href="/assets/files/agentic-engineering/abyss-timing.png"><img src="/assets/files/agentic-engineering/abyss-timing.png" alt="Simulation timeline: a valve sticks at 500 milliseconds and the controller issues safe commands at 1,010 milliseconds while the valve remains closed." loading="lazy" width="1920" height="1120" /></a>
-  <figcaption>Recorded simulation events: commanded and actual valve positions remain separate.</figcaption>
-</figure>
-
-<h2 id="validation-and-limits">Validation and limits</h2>
-
-<p>The original release passed 116 tests. The publication review nevertheless found two edge cases: a single observation could crash the monitor, and a command preceding a fault at the same timestamp could incorrectly satisfy its response rule. Both were repaired; the publication audit passed <strong>124 tests</strong>. The <a href="https://github.com/jewbee2000/abyssbench/blob/main/evidence/publication-audit/README.md">audit preserves the failing cases</a>.</p>
-
-<p>The tool supports one clock and trusted controller callbacks; its fluid model is uncalibrated, with no hardware validation. A real trace and an independent engineer’s trial are the next useful tests.</p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[Replay controller events and check whether the recorded response satisfies an explicit timing contract. Part of Walter Teitelbaum's two-day AI engineering experiment.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/abyss-timing.png" /><media:content medium="image" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/abyss-timing.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">DriverForge: Testing Instrument Drivers Without Hardware</title><link href="https://walter.teitelbaum.us/2026/10/04/driverforge/" rel="alternate" type="text/html" title="DriverForge: Testing Instrument Drivers Without Hardware" /><published>2026-10-04T00:00:00-07:00</published><updated>2026-10-04T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2026/10/04/driverforge</id><content type="html" xml:base="https://walter.teitelbaum.us/2026/10/04/driverforge/"><![CDATA[<p>An instrument driver translates between software and a physical device. That translation can fail even when a response looks perfectly reasonable. For <a href="https://github.com/jewbee2000/driverforge">DriverForge</a>, I asked Codex to investigate a useful addition to existing instrument libraries, establish acceptance checks, and preserve failed examples.</p>
-
-<p>The result is a small Python tool for engineers maintaining instrument drivers, particularly when the hardware is unavailable in continuous integration. It supplies a simulated communication channel, controlled faults, and reports showing the exact bytes exchanged alongside the expected and observed results.</p>
-
-<h2 id="how-it-is-used">How it is used</h2>
-
-<p>The workflow starts with an explicit protocol contract and expected readings. An engineer connects a driver to the test transport, schedules faults such as fragmented responses or timeouts, then inspects the resulting HTML or JSON report. The <a href="https://github.com/jewbee2000/driverforge/blob/main/docs/PUBLIC_API.md">public API</a> also provides a pytest fixture. One integration uses an unchanged PyMeasure Agilent34410A driver through its existing adapter interface. <a href="https://pymeasure.readthedocs.io/en/stable/dev/adding_instruments/tests.html">PyMeasure already supports protocol testing</a>; DriverForge’s contribution is the reusable fault schedules and detailed diagnostic records.</p>
-
-<p>After following the <a href="https://github.com/jewbee2000/driverforge#install-and-demonstrate">installation instructions</a> and activating the environment, run:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>python -m driverforge demo --offline --output artifacts/demo
-</code></pre></div></div>
-
-<p>Open <code class="language-plaintext highlighter-rouge">artifacts/demo/report.html</code> to explore the evidence.</p>
-
-<h2 id="a-small-example">A small example</h2>
-
-<p>One example makes the purpose concrete. A deliberately broken reference driver interprets hexadecimal <code class="language-plaintext highlighter-rouge">FB2E</code> as an unsigned temperature value, producing <strong>643.02 °C</strong> instead of <strong>−12.34 °C</strong>. The report preserves the response bytes and the incorrect interpretation, making the mistake traceable.</p>
-
-<figure class="experiment-figure compact">
-  <a href="/assets/files/agentic-engineering/driver-signed-failure.png"><img src="/assets/files/agentic-engineering/driver-signed-failure.png" alt="DriverForge report showing expected minus 12.34 degrees Celsius and observed 643.02 after a deliberately incorrect unsigned decode." loading="lazy" width="755" height="1060" /></a>
-  <figcaption>A seeded decoding defect under synthetic replay; no hardware measurement is involved.</figcaption>
-</figure>
-
-<h2 id="validation-and-limits">Validation and limits</h2>
-
-<p>The publication audit passed <strong>100 tests</strong>. That includes six regressions added during publication review after discovering that report comparison missed changes to completion status and source evidence. Separately, the offline demo passes 39 reference cases and rejects six deliberately introduced defects.</p>
-
-<p>I would treat this as a starting point for driver development. No physical instruments or independent practitioners have validated it. The reference protocols are fictional, Windows/Python 3.12 is the verified environment, and two synthetic fault cases still fail the upstream integration’s stated consumer contract. Those failures remain visible in the <a href="https://github.com/jewbee2000/driverforge/tree/main/evidence/article-audit">audit evidence</a>.</p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[A small Python tool for replaying protocol faults and inspecting how an instrument driver responds. Part of Walter Teitelbaum's two-day AI engineering experiment.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/driver-signed-failure.png" /><media:content medium="image" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/driver-signed-failure.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">3D Printed Bicycle Components</title><link href="https://walter.teitelbaum.us/2025/04/01/3D-Printed-Bicycle-Components/" rel="alternate" type="text/html" title="3D Printed Bicycle Components" /><published>2025-04-01T00:00:00-07:00</published><updated>2025-04-01T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2025/04/01/3D%20Printed%20Bicycle%20Components</id><content type="html" xml:base="https://walter.teitelbaum.us/2025/04/01/3D-Printed-Bicycle-Components/"><![CDATA[<p>My buddy <a href="https://www.youtube.com/@archmdz">Ari Klau</a> is a badass professional triathlete. However, he has not seen much financial success in the sport yet and does not have a bicycle brand as a sponsor. The sport of triathlon is extremely dependent on marginal gains in aerodynamics for competitive success. The fastest athletes in the world spend countless hours in the wind tunnel, testing various components and positions on the bicycle to become as slippery as possible.</p>
+<p>Its 145 validated core packets are development cases, with no holdout. The tool supports three finite geometry families, and its geometry checks share the OCCT kernel. It does not establish general drawing-review accuracy or approve manufacture. I see its potential in making regressions explainable; independent engineering use is still needed to assess its value.</p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[Compare reviewer behavior on controlled CAD and drawing packages, with evidence for each changed finding. Part of Walter Teitelbaum's two-day AI engineering experiment.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/rfq-plate.png" /><media:content medium="image" url="https://walter.teitelbaum.us/assets/files/agentic-engineering/rfq-plate.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">3D Printed Bicycle Components</title><link href="https://walter.teitelbaum.us/2025/04/01/3D-Printed-Bicycle-Components/" rel="alternate" type="text/html" title="3D Printed Bicycle Components" /><published>2025-04-01T00:00:00-07:00</published><updated>2025-04-01T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2025/04/01/3D%20Printed%20Bicycle%20Components</id><content type="html" xml:base="https://walter.teitelbaum.us/2025/04/01/3D-Printed-Bicycle-Components/"><![CDATA[<p>My buddy <a href="https://www.youtube.com/@archmdz">Ari Klau</a> is a badass professional triathlete. However, he has not seen much financial success in the sport yet and does not have a bicycle brand as a sponsor. The sport of triathlon is extremely dependent on marginal gains in aerodynamics for competitive success. The fastest athletes in the world spend countless hours in the wind tunnel, testing various components and positions on the bicycle to become as slippery as possible.</p>
 
 <p>Without access to resources like that, I have been using my knowledge of aerodynamics to design and print various components for Ari’s race bike in order to give him an opportunity to compete with the best in the world.</p>
 
@@ -390,22 +696,4 @@ Loop pressure drop: (Kpipe + Kvalve/z²) Q², for z &gt; 0</pre>
 
 <p><img src="https://walter.teitelbaum.us/assets/files/Scott%20FEA.jpg" alt="Scott FEA" title="FEA on an adapter piece" /></p>
 
-<p><img src="https://walter.teitelbaum.us/assets/files/Speedmax%20Bottle%20Riser.jpg" alt="Speedmax Bottle Riser" title="Bottle Riser for Canyon Speedmax" /></p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[My buddy Ari Klau is a badass professional triathlete. However, he has not seen much financial success in the sport yet and does not have a bicycle brand as a sponsor. The sport of triathlon is extremely dependent on marginal gains in aerodynamics for competitive success. The fastest athletes in the world spend countless hours in the wind tunnel, testing various components and positions on the bicycle to become as slippery as possible.]]></summary></entry><entry><title type="html">Wooden Couch Riser</title><link href="https://walter.teitelbaum.us/2024/10/11/Theater-Riser/" rel="alternate" type="text/html" title="Wooden Couch Riser" /><published>2024-10-11T00:00:00-07:00</published><updated>2024-10-11T00:00:00-07:00</updated><id>https://walter.teitelbaum.us/2024/10/11/Theater%20Riser</id><content type="html" xml:base="https://walter.teitelbaum.us/2024/10/11/Theater-Riser/"><![CDATA[<p>Being the logician that I am, I generally tend to fabricate concepts for projects based on real problems that need solving. However, in this example, I fabricated a problem for myself, not because it needed solving, but because I was excited to solve it.</p>
-
-<p>I have always had a love for classic cinema; at least ever since the age of 10 when my dad printed out the list of the 100 best movies of all time (<a href="https://www.afi.com/afis-100-years-100-movies-10th-anniversary-edition/">according to the American Film Institute</a>) and stapled it to the TV cabinet in our house, insisting that I watch every film before the age of 18. As a result of this “passion”, I of course now insist on educating all of my friends on all my favorite movies. This is the root cause of the problem I aimed to solve.</p>
-
-<p>A few years back, while still living in Santa Cruz, CA, I purchased a surround sound system, projector, and 150-inch screen on Craigslist. This setup really did the trick, and completely satisfied my constant craving for visual media consumption. Unfortunately, it did not crave my irrepressible desire to educate everyone I know on classical cinema.</p>
-
-<p>Luckily, when I moved to Seattle last January, I had an extra room in my house with plenty of room for my setup, and my mind began to churn on the idea of increasing the seating capacity in the theater.</p>
-
-<p>It was on a chilly weekend in October that I insisted on borrowing my housemate’s truck to drive to Home Depot and pick up some lumber, carpet, and spray adhesive.</p>
-
-<p>Conveniently, plywood comes in 4ft by 8ft sheets, which is the perfect size for a large couch plus some legroom. Lumber also comes in even lengths, which really minimized the quantity of scrap for this project.</p>
-
-<p>I framed the platform by hand using a circular saw and a couple clamps. I wish I has a sawhorse for this job, but it didn’t seem like it was essential. Honestly had very few issues putting the whole thing together. The only real challenge was getting it into my house.</p>
-
-<p><img src="https://walter.teitelbaum.us/assets/files/Theater5.jpg" alt="Picture 5" title="Picture 5" />
-<img src="https://walter.teitelbaum.us/assets/files/Theater4.jpg" alt="Picture 4" title="Picture 4" />
-<img src="https://walter.teitelbaum.us/assets/files/Theater3.jpg" alt="Picture 3" title="Picture 3" />
-<img src="https://walter.teitelbaum.us/assets/files/Theater2.jpg" alt="Picture 2" title="Picture 2" />
-<img src="https://walter.teitelbaum.us/assets/files/Theater1.jpg" alt="Picture 1" title="Picture 1" /></p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[Being the logician that I am, I generally tend to fabricate concepts for projects based on real problems that need solving. However, in this example, I fabricated a problem for myself, not because it needed solving, but because I was excited to solve it.]]></summary></entry></feed>
+<p><img src="https://walter.teitelbaum.us/assets/files/Speedmax%20Bottle%20Riser.jpg" alt="Speedmax Bottle Riser" title="Bottle Riser for Canyon Speedmax" /></p>]]></content><author><name>Walter Teitelbaum</name><email>walter@teitelbaum.us</email></author><summary type="html"><![CDATA[My buddy Ari Klau is a badass professional triathlete. However, he has not seen much financial success in the sport yet and does not have a bicycle brand as a sponsor. The sport of triathlon is extremely dependent on marginal gains in aerodynamics for competitive success. The fastest athletes in the world spend countless hours in the wind tunnel, testing various components and positions on the bicycle to become as slippery as possible.]]></summary></entry></feed>
