@@ -19,12 +19,9 @@
   length.addEventListener("input", size);
   size();
   calculator.hidden = false;
-  const drill = article.querySelector("#drill");
-  const showDrill = () => { if (location.hash === "#drill") drill.open = true; };
-  showDrill();
-  window.addEventListener("hashchange", showDrill);
-  article.querySelector('a[href="#drill"]').addEventListener("click", () => { drill.open = true; });
-
+  document.querySelector('a[href="#length"]').addEventListener('click', e => {
+    requestAnimationFrame(()=>{length.focus({preventScroll:true}); length.select()});
+  });
   // The ordinary image links still work without dialog support or JavaScript.
   if (!window.HTMLDialogElement || !HTMLDialogElement.prototype.showModal) return;
   const viewer = document.createElement("dialog");

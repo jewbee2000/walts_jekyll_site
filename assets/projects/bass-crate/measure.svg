@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="710" viewBox="0 0 980 710" role="img" aria-labelledby="title desc" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">Measure the closed bass case</title>
+<desc id="desc">Measure straight from the retracted endpin to the far end of the scroll pocket. Measure the widest point across the lower bout, then the full depth from the back to the highest point over the bridge.</desc>
+<defs>
+ <marker id="tip" viewBox="0 0 12 10" markerWidth="13" markerHeight="11" markerUnits="userSpaceOnUse" refX="11" refY="5" orient="auto-start-reverse"><path d="M0 0L12 5L0 10Z" fill="#193f3d"/></marker>
+</defs>
+<rect width="980" height="710" fill="#faf8f2"/>
+<g fill="none" stroke="#79968d" stroke-width="1.6">
+ <path d="M150 230V46 M915 195V46 M282 100H69 M282 390H69 M380 446H69 M333 676H69"/>
+</g>
+<g stroke="#193f3d" stroke-width="2.6" fill="none" marker-start="url(#tip)" marker-end="url(#tip)">
+ <path d="M150 55H915"/><path d="M78 100V390"/><path d="M78 446V676"/>
+</g>
+<g fill="#193f3d" font-family="Arial,sans-serif" font-size="32" font-weight="bold" text-anchor="middle">
+ <text x="532" y="39">Length</text>
+ <text transform="translate(58 245) rotate(-90)">Width</text>
+ <text transform="translate(58 561) rotate(-90)">Depth</text>
+</g>
+<g stroke="#193f3d" stroke-width="3.4" fill="#d9eae3">
+ <path fill="#193f3d" d="M150 237h34v16h-34zM150 575h33v16h-33z"/>
+ <path d="M174 245 C174 156 215 100 298 100 C365 100 371 146 415 146 C448 146 457 122 492 129 C539 138 568 192 621 198 L868 202 Q915 202 915 245 Q915 288 868 288 L621 292 C568 298 539 352 492 361 C457 368 448 344 415 344 C371 344 365 390 298 390 C215 390 174 334 174 245Z"/>
+ <path d="M174 574 Q174 544 202 537 L348 455 Q367 446 390 446 Q407 446 425 451 L813 521 Q885 529 906 564 Q915 578 915 602 Q915 639 882 639 L850 639 Q835 639 813 627 L643 574 Q616 566 603 591 L572 640 Q550 676 504 676 H231 Q174 676 174 633Z"/>
+</g>
+<g stroke="#547e72" stroke-width="2.4" fill="none">
+ <path d="M187 245 C187 163 225 113 298 113 C363 113 363 159 415 159 C450 159 461 136 490 142 C534 151 560 205 621 211 L868 215 Q902 215 902 245 Q902 275 868 275 L621 279 C560 285 534 339 490 348 C461 354 450 331 415 331 C363 331 363 377 298 377 C225 377 187 327 187 245Z"/>
+ <rect x="232" y="168" width="180" height="154" rx="25"/>
+ <path d="M244 183 H372 M184 612 C230 618 444 613 530 598 Q570 591 593 553 Q608 532 652 541 L844 595 Q885 606 903 598"/>
+ <path d="M379 184h-15" stroke="#193f3d" stroke-width="6"/>
+ <rect x="499" y="218" width="94" height="54" rx="11"/>
+ <path d="M514 251v-12q0-4 6-4h52q6 0 6 4v12" stroke-width="8"/>
+</g>
+</svg>

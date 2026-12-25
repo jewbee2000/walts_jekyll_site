@@ -1,11 +1,11 @@
 ---
 layout: page
-title: "A shipping crate for my upright bass"
+title: "DIY - Upright Bass Shipping Crate"
 card_title: "An upright bass shipping crate"
 date: 2026-12-25 00:00:00 -0800
 permalink: /upright-bass-crate/
 lead: "Cut list, assembly drawings and packing instructions for a plywood upright bass crate."
-description: "Build an upright bass shipping crate with three sheets of plywood. Includes dimensioned drawings, a printable cut list, a strap slot template and packing photos."
+description: "Build an upright bass shipping crate with three sheets of plywood. Includes dimensioned drawings, a printable cut list and packing photos."
 image: /assets/projects/bass-crate/cover.jpg
 thumbnail: /assets/projects/bass-crate/cover.jpg
 thumbnail_alt: "The bass resting on foam on the rear plywood panel during a test fit"
@@ -13,320 +13,359 @@ article_wide: true
 custom_intro: true
 ---
 {% assign kit = '/assets/projects/bass-crate/' | relative_url %}
-<link rel="stylesheet" href="{{ kit }}guide.css?v=2">
+<link rel="stylesheet" href="{{ kit }}guide.css?v=4a160593a">
 <div class="bc" id="crate-guide">
   <div class="bc-hero">
     <div>
-      <p class="bc-kicker">Woodworking &nbsp; / &nbsp; <time datetime="2026-12-25">December 25, 2026</time></p>
+      <div class="bc-kicker">
+        Woodworking
+      </div>
       <h1><a href="{{ page.url | relative_url }}">{{ page.title }}</a></h1>
-      <p class="bc-deck">I built this plywood crate to move my upright bass from Seattle to Boston.</p>
-      <p>I laid the bass on its back in a padded soft case. Upholstery foam supported the back and neck. Two cam straps limited movement at the neck and endpin.</p>
-      <a class="bc-download" href="{{ kit }}workshop.pdf"><span aria-hidden="true">↓</span> Cut list &amp; drilling template <small>PDF</small></a>
+      <div class="intro">
+        <p>I&#x27;m moving across the country. I built a sturdy wooden crate for my upright to protect it in transit.</p>
+        <p><a class="bc-download" href="{{ kit }}workshop.pdf?v=4e2198446" target="_blank" rel="noopener">Printable cut list and layout</a></p>
+      </div>
     </div>
-    <figure>
-      <a href="{{ kit }}fitting.webp"><img src="{{ kit }}fitting.webp" width="1260" height="1680" fetchpriority="high" alt="Walt beside the bass on a foam sheet with a block supporting its neck and pierced foam at the endpin."></a>
-      <figcaption>Test fit on the back panel before packing the bass in its case.</figcaption>
-    </figure>
   </div>
-  <nav class="bc-nav" aria-label="In this build">
-    <a href="#fit">Check the fit</a><a href="#stock">Materials</a><a href="#cuts">Cut list</a><a href="#build">Assembly</a><a href="#drill">Screw layout</a><a href="#pack">Packing</a>
+  <nav class="bc-nav" aria-label="Sections">
+    <a href="#fit">Measurements</a>
+    <a href="#stock">Materials</a>
+    <a href="#cuts">Cut list</a>
+    <a href="#build">Assembly</a>
+    <a href="#sides">Build the sides</a>
+    <a href="#bottom">Step 6</a>
+    <a href="#pack">Packing</a>
+    <a href="#move">Loading</a>
   </nav>
-
   <section id="fit">
-    <p class="bc-kicker">Dimensions</p>
-    <h2>Measure the bass in its case</h2>
-    <div class="bc-pair bc-wide">
-      <figure>
-        <a href="{{ kit }}outside.svg"><img src="{{ kit }}outside.svg" width="1060" height="628" alt="Finished crate on three runners with three ribs across the lift-off lid. Outside dimensions are 84 11/16 inches long, 36 11/16 wide and 31 11/16 high."></a>
-        <figcaption><strong>84 11/16″ long × 36 11/16″ wide × 31 11/16″ high</strong>, including runners and ribs. The two end skins add 11/16″ to the 84″ frame.</figcaption>
-      </figure>
+    <h2>Measure the Instrument</h2>
+    <div class="bc-pair measure">
       <div>
-        <p>Retract and lock the endpin. Measure from the tip to the scroll, across the widest bout and from the back to the highest point. Include the case, bridge and tuners.</p>
-        <p>The interior measures <strong>81″ × 33″ × 27″</strong> at center and 80 21/32″ long at the foot strips. Allow at least <strong>2″ between the bass and wood</strong> after the foam settles.</p>
+        <figure>
+          <a href="{{ kit }}measure.svg?v=13af8aacb"><img fetchpriority="high" decoding="async" alt="Top and side views of the closed case with arrows for length, width and depth." width="980" height="710" src="{{ kit }}measure.svg?v=13af8aacb"></a>
+        </figure>
+      </div>
+      <div>
+        <p>Retract and lock the endpin. Lay the bass on its back in the closed case. Measure in straight lines.</p>
+        <ul>
+          <li><strong>Length</strong> from the endpin to the scroll</li>
+          <li><strong>Width</strong> across the lower bout at its widest</li>
+          <li><strong>Depth</strong> from the floor to the bridge</li>
+        </ul>
       </div>
     </div>
     <div class="bc-note">
-      <h3>Bridge clearance</h3>
-      <p>The plans call for removing the bridge. I left mine in place. Check the space above the bridge with a straightedge across the rim, allowing for any lid padding.</p>
-      <p>Consult a bass luthier before removing the bridge or strings. Releasing string tension can dislodge the soundpost. See <a href="https://gollihurmusic.com/news/shipping-an-upright-bass-its-complicated/">Gollihur Music’s shipping instructions</a>.</p>
+      <h3>Check the fit</h3>
+      <p>Allow at least 2″ between the instrument and the wood.</p>
+      <p>I left the bridge on. Ask a bass luthier before removing the bridge or strings. <a href="https://gollihurmusic.com/news/shipping-an-upright-bass-its-complicated/" target="_blank" rel="noopener">Gollihur Music’s shipping guidance</a></p>
     </div>
-    <div class="bc-fit">
+    <div class="bc-pair dims">
       <div>
-        <h3>Frame length</h3>
-        <p>The 84″ frame is designed for a packed bass up to 76½″ long, 29″ wide and 23″ deep. Allow 2¼″ at each end plus two 1½″ rails.</p>
-        <p>For a longer bass, add 7½″ to its packed length. Round up to the next ½″. Use that length for both A panels, both B panels and all four D rails. The cut layout works up to 87½″.</p>
+        <h3>My Crate&#x27;s Dimensions</h3>
+        <div class="tablewrap">
+          <table>
+            <thead>
+              <tr><th>Measurement</th><th>Inside</th><th>Outside</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Length</th><td>81″</td><td>84 11/16″</td></tr>
+              <tr><th scope="row">Width</th><td>33″</td><td>36 11/16″</td></tr>
+              <tr><th scope="row">Height</th><td>27″</td><td>31 11/16″</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Outside measurements include the ribs and runners. Inside length is measured down the center.</p>
       </div>
-      <div class="bc-calc" hidden>
-        <label for="covered-length">Packed length in inches</label>
-        <input id="covered-length" type="number" min="0.01" step="any" value="76.5" inputmode="decimal" aria-describedby="length-help">
-        <output for="covered-length" aria-live="polite"></output>
-        <small id="length-help">Length only. Check width, depth and clearance separately.</small>
+      <div>
+        <figure>
+          <a href="{{ kit }}outside.svg?v=a1588bb51"><img loading="lazy" decoding="async" alt="Finished crate with the lid ribs and bottom runners." width="1060" height="628" src="{{ kit }}outside.svg?v=a1588bb51"></a>
+        </figure>
+      </div>
+    </div>
+    <div class="bc-pair bc-fit">
+      <div>
+        <h3>Adjusting the length</h3>
+        <p>The frame dimensions include clearance at each end.</p>
+        <p>If your bass is longer than mine, use the <a href="#length">length calculator</a> to size A, B and D.</p>
+      </div>
+      <div>
+        <div class="bc-calc" id="length" hidden>
+          <label for="covered-length">Case length in inches</label><input id="covered-length" type="number" min="0.01" step="any" value="76.5" inputmode="decimal"><output for="covered-length" aria-live="polite"></output><small>Check width, depth and clearance separately.</small>
+        </div>
       </div>
     </div>
   </section>
-
   <section id="stock">
-    <p class="bc-kicker">3 sheets &nbsp; / &nbsp; 9 boards</p>
     <h2>Materials and tools</h2>
+    <p>Home Depot links are examples.</p>
     <div class="bc-pair bc-stock">
       <div>
-        <h3>Wood &amp; hardware</h3>
-        <ul>
-          <li><strong>3 sheets</strong> of ⅜″ CDX plywood, 48″ × 96″ (11/32″ actual).</li>
-          <li><strong>8 kiln-dried SPF 2×4s</strong>, 96″ long (1½″ × 3½″ actual).</li>
-          <li><strong>1 kiln-dried 2×3</strong>, 96″ long (1½″ × 2½″ actual). Choose straight, untreated boards.</li>
-          <li><strong>210 flat-head wood screws</strong>, #8 × 1¼″ (one box of 214), and wood glue.</li>
-        </ul>
-        <h3>Tools</h3>
-        <p>I used a cordless circular saw with a clamp-on metal guide for the plywood.</p>
-        <ul>
-          <li>Tape measure, pencil, square, straightedge and clamps</li>
-          <li>Drill/driver, pilot and clearance bits, ⅜″ bit</li>
-          <li>Hand saw, round file, sandpaper and serrated foam knife</li>
-        </ul>
-        <h3>Packing supplies</h3>
-        <p>Padded soft case, soft cloth and two 1″ × 6′ padded cam straps. The plans specify plain webbing tails and buckle sleeves.</p>
-        <p>I used scrap upholstery foam, pillows, blankets, contractor bags and desiccant packets. If buying foam, allow about 48″ × 72″ × 2″ of firm foam plus softer pieces.</p>
-        <p>For the crate, use separate rated cargo straps and edge protectors.</p>
+        <h3>Lumber and hardware</h3>
+        <div class="tablewrap">
+          <table>
+            <thead>
+              <tr><th>Material</th><th>Size</th><th>Quantity</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row"><a href="https://www.homedepot.com/p/206821410" target="_blank" rel="noopener">⅜″ CDX plywood</a></th><td>48″ × 96″</td><td>3 sheets</td></tr>
+              <tr><th scope="row"><a href="https://www.homedepot.com/p/300720074" target="_blank" rel="noopener">Kiln-dried SPF</a></th><td>2×4 × 96″</td><td>8 boards</td></tr>
+              <tr><th scope="row"><a href="https://www.homedepot.com/p/100038668" target="_blank" rel="noopener">Kiln-dried lumber</a></th><td>2×3 × 96″</td><td>1 board</td></tr>
+              <tr><th scope="row"><a href="https://www.homedepot.com/p/316219935" target="_blank" rel="noopener">#8 flat-head wood screws</a></th><td>1¼″</td><td>1 box</td></tr>
+              <tr><th scope="row"><a href="https://www.homedepot.com/p/206802389" target="_blank" rel="noopener">Cam straps</a> (add foam)</th><td>1″ × 6′</td><td>2</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The plywood measures 11/32″ thick.</p>
       </div>
-      <figure>
-        <a href="{{ kit }}bench.webp"><img src="{{ kit }}bench.webp" width="1260" height="1678" loading="lazy" alt="Plywood placed on framing at the workbench beside drills, clamps and wood glue. Lettered boards are stacked to the right."></a>
-        <figcaption>Mark each part with its cut-list letter.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section id="cuts">
-    <p class="bc-kicker">Cut list &nbsp; / &nbsp; 84″ frame</p>
-    <h2>Parts and dimensions</h2>
-    <div class="bc-pair bc-parts">
-      <figure>
-        <a href="{{ kit }}exploded.svg"><img src="{{ kit }}exploded.svg" width="1170" height="1490" loading="lazy" alt="Exploded isometric of the lid and G ribs, B sides with D rails and F posts, C ends with E rails, K strips at the foot, rear A with J backers and H runners."></a>
-        <figcaption>Foot at left, scroll at right. Select any drawing to enlarge it.</figcaption>
-      </figure>
       <div>
-        <table>
-          <caption>Finished cuts, in inches</caption>
-          <thead><tr><th>ID</th><th>Part</th><th>Qty.</th><th>Cut</th></tr></thead>
-          <tbody>
-            <tr><th colspan="4" scope="rowgroup">CDX plywood</th></tr>
-            <tr><th scope="row">A</th><td>Back and lid</td><td>2</td><td>84 × 36</td></tr>
-            <tr><th scope="row">B</th><td>Side</td><td>2</td><td>84 × 23</td></tr>
-            <tr><th scope="row">C</th><td>End half</td><td>4</td><td>36 × 11½</td></tr>
-            <tr><th scope="row">K</th><td>Foot strip</td><td>2</td><td>8 × 26</td></tr>
-          </tbody>
-          <tbody>
-            <tr><th colspan="4" scope="rowgroup">2×4</th></tr>
-            <tr><th scope="row">D</th><td>Long rail</td><td>4</td><td>84</td></tr>
-            <tr><th scope="row">E</th><td>End rail</td><td>6</td><td>33</td></tr>
-            <tr><th scope="row">F</th><td>Corner post</td><td>4</td><td>20</td></tr>
-            <tr><th scope="row">G</th><td>Lid rib</td><td>3</td><td>29</td></tr>
-            <tr><th scope="row">J</th><td>Strap backer</td><td>2</td><td>8</td></tr>
-          </tbody>
-          <tbody>
-            <tr><th colspan="4" scope="rowgroup">2×3</th></tr>
-            <tr><th scope="row">H</th><td>Rear runner</td><td>3</td><td>31</td></tr>
-          </tbody>
-        </table>
+        <h3>Tools and supplies</h3>
+        <ul>
+          <li><a href="https://www.homedepot.com/p/204279858" target="_blank" rel="noopener">Cordless drill</a></li>
+          <li><a href="https://www.homedepot.com/p/341366216" target="_blank" rel="noopener">Cordless driver</a></li>
+          <li><a href="https://www.homedepot.com/p/203176189" target="_blank" rel="noopener">T20 Torx bit</a> (included with screws)</li>
+          <li><a href="https://www.homedepot.com/p/205878999" target="_blank" rel="noopener">7/64″ bit for pilot holes</a></li>
+          <li><a href="https://www.homedepot.com/p/205879022" target="_blank" rel="noopener">½″ bit for slots</a></li>
+          <li><a href="https://www.homedepot.com/p/204607262" target="_blank" rel="noopener">Stud finder</a></li>
+          <li><a href="https://www.homedepot.com/p/311799076" target="_blank" rel="noopener">Straightedge saw guide</a></li>
+          <li><a href="https://www.homedepot.com/p/203164241" target="_blank" rel="noopener">Circular saw</a></li>
+          <li><a href="https://www.homedepot.com/p/100019154" target="_blank" rel="noopener">Tape measure</a>, <a href="https://www.homedepot.com/p/313849151" target="_blank" rel="noopener">pencil</a>, <a href="https://www.homedepot.com/p/100204103" target="_blank" rel="noopener">square</a>, <a href="https://www.homedepot.com/p/100118266" target="_blank" rel="noopener">straightedge</a></li>
+          <li><a href="https://www.homedepot.com/p/204986203" target="_blank" rel="noopener">Clamps</a></li>
+          <li><a href="https://www.homedepot.com/p/202180087" target="_blank" rel="noopener">Wood glue</a></li>
+          <li><a href="https://www.homedepot.com/p/203359624" target="_blank" rel="noopener">Knife for trimming foam</a></li>
+          <li><a href="https://www.homedepot.com/p/300575488" target="_blank" rel="noopener">Safety glasses</a>, <a href="https://www.homedepot.com/p/345416155" target="_blank" rel="noopener">earmuffs</a>, <a href="https://www.homedepot.com/p/338017742" target="_blank" rel="noopener">dust mask</a></li>
+        </ul>
       </div>
     </div>
-    <h3 class="bc-sub">Plywood layout</h3>
-    <p>Measure from the edge of the saw’s base to the blade. Offset the guide by that distance and test on scrap. Keep the blade on the waste side of the line. The layout allows for a ⅛″ kerf.</p>
-    <p>Support both sides of the cut and clamp the sheet and guide. Remove the battery before setting the blade ⅛″ below the plywood. Check the guard and use eye, hearing and dust protection. <a href="https://www.ccohs.ca/oshanswers/safety_haz/power_tools/saw_circ.html">Circular saw safety</a></p>
-    <div class="bc-pair bc-maps">
-      <figure>
-        <h4>Sheets 1 and 2 <span>Cut each this way</span></h4>
-        <a href="{{ kit }}sheets-1-2.svg"><img src="{{ kit }}sheets-1-2.svg" width="960" height="548" loading="lazy" alt="Each sheet yields one A, two C halves and one K strip cut from the tail beside A."></a>
-        <figcaption>Rip a 36″ strip. Cut A to 84″ and cut K from the short offcut. Rip the remaining long strip to 11½″ and cut two 36″ pieces for C.</figcaption>
-      </figure>
-      <figure>
-        <h4>Sheet 3 <span>Both long sides</span></h4>
-        <a href="{{ kit }}sheet-3.svg"><img src="{{ kit }}sheet-3.svg" width="960" height="548" loading="lazy" alt="Two parallel B pieces, 84 by 23 inches, with offcuts at the ends and along the edge."></a>
-        <figcaption>Rip two 23″ strips and cut each to 84″. Match the factory edges. Save scrap for testing the strap slots.</figcaption>
-      </figure>
-    </div>
-    <h3 class="bc-sub">Framing cuts per board</h3>
-    <p>Lay each 96″ board flat. Boards 5–7 use 95″ before kerfs. Clamp short pieces and finish with a hand saw.</p>
-    <ul class="bc-boards">
-      <li><b>2×4s &nbsp; 1–2</b><span>One D (84″) and one J (8″) from each</span></li>
-      <li><b>2×4s &nbsp; 3–4</b><span>One D (84″) from each</span></li>
-      <li><b>2×4s &nbsp; 5–7</b><span>Two E (33″) and one G (29″) from each</span></li>
-      <li><b>2×4 &nbsp; 8</b><span>Four F (20″)</span></li>
-      <li><b>2×3 &nbsp; 9</b><span>Three H (31″)</span></li>
+    <h3 class="bc-sub">Packing supplies</h3>
+    <ul class="supplies">
+      <li>Padded bass case</li>
+      <li>Scrap upholstery foam</li>
+      <li>Pillows, soft blankets and contractor bags</li>
+      <li>Desiccant packets</li>
+      <li>Ratchet strap for the crate</li>
     </ul>
   </section>
-
-  <section id="build">
-    <p class="bc-kicker">Assembly</p>
-    <h2>Assemble the crate</h2>
-    <p>Label the two A panels <strong>back</strong> and <strong>lid</strong>. Mark the endpin end of each as the <strong>foot</strong>. Draw a lengthwise centerline 18″ from either side of the back.</p>
-    <p>Clamp joints square. Drill clearance holes through plywood and pilot holes in the framing sized to the screw’s core. Glue permanent joints. Seat screws flush. <strong>Do not glue the lid to the frame.</strong></p>
-    <details id="drill">
-      <summary>Screw positions and quantities</summary>
-      <p>Measure in inches from the foot for length, one side of the 36″ frame for width and the inside face of the back for depth. Drive screws through plywood into wood. Avoid crossing screw paths.</p>
-      <p><strong>Long rows</strong> use 2, 10, 18, 26, 34, 42, 50, 58, 66, 74 and 82. For longer frames, space 11 holes evenly between marks 2″ from each end.</p>
-      <table>
-        <thead><tr><th>Joint</th><th>Hole centers</th><th>Qty.</th></tr></thead>
+  <section id="cuts">
+    <h2>Cut list</h2>
+    <p>Dimensions are in inches. The endpin end of the crate is the foot.</p>
+    <div class="bc-pair bc-parts">
+      <div>
+        <figure>
+          <a href="{{ kit }}exploded.svg?v=202925a67"><img loading="lazy" decoding="async" alt="Exploded view of the crate with letters matching the cut list." width="1170" height="1490" src="{{ kit }}exploded.svg?v=202925a67"></a>
+        </figure>
+      </div>
+      <div>
+        <div class="tablewrap">
+          <table class="cut-table">
+            <thead>
+              <tr><th>ID</th><th>Part</th><th>Stock</th><th>Qty.</th><th>Cut</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">A</th><td>Back and lid</td><td>Plywood</td><td>2</td><td>84 × 36</td></tr>
+              <tr><th scope="row">B</th><td>Side</td><td>Plywood</td><td>2</td><td>84 × 23</td></tr>
+              <tr><th scope="row">C</th><td>End half</td><td>Plywood</td><td>4</td><td>36 × 11½</td></tr>
+              <tr><th scope="row">K</th><td>Foot strip</td><td>Plywood</td><td>2</td><td>8 × 26</td></tr>
+              <tr><th scope="row">D</th><td>Long rail</td><td>2×4</td><td>4</td><td>84</td></tr>
+              <tr><th scope="row">E</th><td>End rail</td><td>2×4</td><td>6</td><td>33</td></tr>
+              <tr><th scope="row">F</th><td>Corner post</td><td>2×4</td><td>4</td><td>20</td></tr>
+              <tr><th scope="row">G</th><td>Lid rib</td><td>2×4</td><td>3</td><td>29</td></tr>
+              <tr><th scope="row">J</th><td>Strap backer</td><td>2×4</td><td>2</td><td>8</td></tr>
+              <tr><th scope="row">H</th><td>Bottom runner</td><td>2×3</td><td>3</td><td>31</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <h3 class="bc-sub">Cutting the plywood</h3>
+    <p>Support both sides of the cut. Set the blade depth to be just below the plywood. <a href="https://www.ccohs.ca/oshanswers/safety_haz/power_tools/saw_circ.html" target="_blank" rel="noopener">Circular saw safety</a></p>
+    <div class="bc-pair bc-maps">
+      <div>
+        <h4>Back, lid and ends</h4>
+        <figure>
+          <a href="{{ kit }}sheets-1-2.svg?v=56dc15253"><img loading="lazy" decoding="async" alt="Cut A, C and K from each sheet." width="960" height="548" src="{{ kit }}sheets-1-2.svg?v=56dc15253"></a><figcaption>Rip a 36″ strip. Cut A to 84″. Cut K from the offcut. Rip the remaining strip to 11½″. Crosscut it into 36″ lengths for C. Repeat on the next sheet.</figcaption>
+        </figure>
+      </div>
+      <div>
+        <h4>Sides</h4>
+        <figure>
+          <a href="{{ kit }}sheet-3.svg?v=1f35be5cb"><img loading="lazy" decoding="async" alt="Side panels B cut lengthwise from the sheet." width="960" height="548" src="{{ kit }}sheet-3.svg?v=1f35be5cb"></a><figcaption>Rip 23″ strips for B. Cut each to 84″.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <h3 class="bc-sub">Framing cuts</h3>
+    <div class="tablewrap">
+      <table class="frame-table">
+        <thead>
+          <tr><th>Boards</th><th>Stock</th><th>Cuts per board</th></tr>
+        </thead>
         <tbody>
-          <tr><th scope="row">B → D, F</th><td>Long row ¾ from each long edge of B. For F, mark 1¾ from each end and drill at depths 5, 13½ and 22.</td><td>56</td></tr>
-          <tr><th scope="row">C → E, F</th><td>For E, use widths 6, 14, 22 and 30 at depths 2¾, 12¾, 14¼ and 24¼. For F, mark ¾ from each side at depths 6, 10, 17 and 21.</td><td>48</td></tr>
-          <tr><th scope="row">A → D, E</th><td>Inset ¾ all around. One long row per D and four screws per end at widths 6, 14, 22 and 30. Skip the middle E. Use 30 per panel.</td><td>60</td></tr>
-          <tr><th scope="row">A → G, H</th><td>Drive from inside. Center five evenly along each piece, starting and ending 2 from its ends.</td><td>30</td></tr>
-          <tr><th scope="row">A → J</th><td>Drive four per block from inside, 1 from each short end and ¾ from each long edge.</td><td>8</td></tr>
-          <tr><th scope="row">K → E</th><td>On each strip’s centerline, use depths 1¾, 12½, 14½ and 25¼.</td><td>8</td></tr>
+          <tr><th scope="row">1–2</th><td>2×4</td><td>D and J</td></tr>
+          <tr><th scope="row">3–4</th><td>2×4</td><td>D</td></tr>
+          <tr><th scope="row">5–7</th><td>2×4</td><td>2 E + G</td></tr>
+          <tr><th scope="row">8</th><td>2×4</td><td>4 F</td></tr>
+          <tr><th scope="row">9</th><td>2×3</td><td>3 H</td></tr>
         </tbody>
       </table>
-      <a href="{{ kit }}workshop.pdf#page=2">Print the screw layout</a>
-    </details>
+    </div>
+  </section>
+  <section id="build">
+    <h2>Assembly</h2>
+    <p>Apply wood glue to every permanent joint. Use enough screws to hold the panels firmly against the frame without any flex or gaps.</p>
+    <div class="bc-step" id="mark">
+      <div>
+        <h3><span class="step-num">01</span>Mark the strap locations</h3>
+        <p>Label the A panels <strong>back</strong> and <strong>lid</strong>. Mark the orientation of each.</p>
+        <p>Lay the cased bass on foam and center it on the panel. Mark the endpin and the neck strap location. Remove the bass.</p>
+        <figure class="bc-step-art">
+          <a href="{{ kit }}profile.svg?v=b30244bab"><img loading="lazy" decoding="async" alt="Bass resting on foam on back panel A. P marks the endpin and N marks the neck strap near the scroll." width="960" height="375" src="{{ kit }}profile.svg?v=b30244bab"></a><figcaption>Line up the neck support and strap at N.</figcaption>
+        </figure>
+      </div>
+      <figure class="bc-bench">
+        <a href="{{ kit }}fitting.webp"><img loading="lazy" decoding="async" alt="Bass on the back panel with foam under the neck and body." width="1260" height="1680" src="{{ kit }}fitting.webp"></a><figcaption>Test fit to identify where the foam needs to go</figcaption>
+      </figure>
+    </div>
+    <div class="bc-step" id="sides">
+      <div>
+        <h3><span class="step-num">02</span>Build the sides</h3>
+        <p>Lay the D rails flat with a 20″ gap. Fit an F post between them at each end.</p>
+        <p>Center B over the frame. Leave 2″ of each rail exposed. Fasten B to the rails and posts. Repeat for the other side.</p>
+        <figure class="bc-step-art">
+          <a href="{{ kit }}side.svg?v=ee036105b"><img loading="lazy" decoding="async" alt="Side panel B with rails D and posts F." width="964" height="417" src="{{ kit }}side.svg?v=ee036105b"></a>
+        </figure>
+      </div>
+      <figure class="bc-bench">
+        <a href="{{ kit }}bench.webp"><img loading="lazy" decoding="async" alt="Plywood and framing on the workbench beside the drills, clamps and wood glue." width="1260" height="1678" src="{{ kit }}bench.webp"></a><figcaption>Label each piece as you cut it.</figcaption>
+      </figure>
+    </div>
+    <div class="bc-step bc-stage" id="ends">
+      <h3><span class="step-num">03</span>Build the ends</h3>
+      <div class="bc-pair bc-phases">
+        <div>
+          <figure>
+            <a href="{{ kit }}end.svg?v=5b19f75e1"><img loading="lazy" decoding="async" alt="End panels C meet on the middle E rail." width="556" height="471" src="{{ kit }}end.svg?v=5b19f75e1"></a>
+          </figure>
+          <p>Lay the E rails flat. Set the outside edges 27″ apart. Center the middle rail between them.</p>
+          <p>Butt the C panels together on the middle rail. Leave 1½″ of plywood overhanging each side. Leave 2″ of framing exposed at the back and lid. Fasten the panels and repeat for the other end.</p>
+        </div>
+        <div>
+          <figure>
+            <a href="{{ kit }}foot.svg?v=53850c79c"><img loading="lazy" decoding="async" alt="Foot strips K with a gap for the endpin." width="620" height="494" src="{{ kit }}foot.svg?v=53850c79c"></a>
+          </figure>
+          <p>Fit the K strips inside the foot end. Center each strip 11″ from its nearest side. Leave ½″ at the top and bottom. Fasten the strips to the E rails.</p>
+        </div>
+      </div>
+    </div>
     <div class="bc-step">
       <div>
-        <h3><span>01</span>Mark the two strap locations</h3>
-        <p>Lay the back flat. Center the cased bass on foam under both bouts. Place the retracted tip 3¾″ from the foot for the 76½″ layout. Check for 2″ of clearance at the scroll and tuners.</p>
-        <p>On the centerline, mark the endpin socket <strong>P</strong> and the neck strap location <strong>N</strong> near the scroll. Record each mark’s distance from the foot and the gap between the panel and case. Check runner clearance in step 6. Remove the bass before drilling.</p>
+        <h3><span class="step-num">04</span>Drill the strap slots</h3>
+        <p>Mark a pair of slots at P and another at N. Keep P at least 3½″ from the foot. Run the slots lengthwise, 2¼″ to either side of the centerline.</p>
+        <p>I used a ½″ bit to drill a row of adjacent holes for each slot. Smooth the edges and check that the strap slides freely.</p>
       </div>
       <figure>
-        <a href="{{ kit }}profile.svg?v=2"><img src="{{ kit }}profile.svg?v=2" width="960" height="435" loading="lazy" alt="Side view with the case omitted. At N near the scroll, a small foam insert sits between the strings and fingerboard, directly above the neck support."></a>
-        <figcaption>N marks the neck strap and the foam insert under the strings. Support heights vary by instrument.</figcaption>
+        <a href="{{ kit }}slots.svg?v=f55635132"><img loading="lazy" decoding="async" alt="Strap slots on either side of backer J." width="900" height="460" src="{{ kit }}slots.svg?v=f55635132"></a>
       </figure>
     </div>
     <div class="bc-step">
       <div>
-        <h3><span>02</span>Build both sides</h3>
-        <p>Lay two D rails flat, 20″ apart. Fit an F post flush at each end. Center B over the frame, overlapping each D by 1½″ and leaving 2″ exposed. Glue and screw B to D and F.</p>
+        <h3><span class="step-num">05</span>Build the lid</h3>
+        <p>Lay the G ribs flat. Center the outer ribs 14″ from each end of the lid. Space the middle rib evenly between them.</p>
+        <p>Lay the lid panel A on top. Use a stud finder to locate the ribs. Drill pilot holes through A and screw it to G.</p>
       </div>
       <figure>
-        <a href="{{ kit }}side.svg"><img src="{{ kit }}side.svg" width="964" height="417" loading="lazy" alt="Inside of an 84 by 27 inch side, with a 23 inch skin B over D rails and F posts."></a>
-        <figcaption>Inside view. Dashed lines mark the plywood edges. Drive screws from outside at the dots.</figcaption>
+        <a href="{{ kit }}lid-build.svg?v=ec38715cc"><img loading="lazy" decoding="async" alt="Lid panel A lowers onto the flat G ribs on the bench." width="1020" height="500" src="{{ kit }}lid-build.svg?v=ec38715cc"></a>
+      </figure>
+    </div>
+    <div class="bc-step bc-stage" id="bottom">
+      <h3><span class="step-num">06</span>Build the bottom</h3>
+      <div class="bc-pair bc-phases">
+        <div>
+          <figure>
+            <a href="{{ kit }}backers.svg?v=7773d37d6"><img loading="lazy" decoding="async" alt="Panel A lowers onto the J blocks. The screws go through the plywood into J." width="1100" height="454" src="{{ kit }}backers.svg?v=7773d37d6"></a><figcaption>Keep the endpin block at least 2″ from the foot.</figcaption>
+          </figure>
+          <p>Lay both J blocks flat on the bench. Lower the back panel A onto them. Center each block lengthwise between its slots.</p>
+          <p>Locate each block with a <strong>stud finder</strong>. Drill pilot holes through A and drive two screws into each J.</p>
+        </div>
+        <div>
+          <figure>
+            <a href="{{ kit }}runners.svg?v=b8bf962c3"><img loading="lazy" decoding="async" alt="The J blocks stay attached under A as it lowers onto the H runners. The stud finder locates H through the plywood." width="1100" height="454" src="{{ kit }}runners.svg?v=b8bf962c3"></a><figcaption>Leave at least 1″ between J and H. If you move a runner, move the matching lid rib.</figcaption>
+          </figure>
+          <p>Lift A with J attached. Stand the three H runners on edge, aligned with the lid ribs. Lower A onto H. Locate each runner with the stud finder. Drill pilot holes through A and drive the screws into H.</p>
+        </div>
+      </div>
+      <p>Thread each strap down through a slot, around J and up through the adjacent slot. Keep the buckles inside.</p>
+    </div>
+    <div class="bc-step">
+      <div>
+        <h3><span class="step-num">07</span>Join the walls</h3>
+        <p>Stand the walls on their lid edges with the plywood facing out. Fit the ends between the sides and clamp the corners.</p>
+        <p>Adjust the frame until the diagonals match. Fasten the overhanging edges of C to the corner posts.</p>
+      </div>
+      <figure>
+        <a href="{{ kit }}corners.svg?v=74de24d98"><img loading="lazy" decoding="async" alt="The end assemblies fit between the sides and overlap the posts." width="960" height="540" src="{{ kit }}corners.svg?v=74de24d98"></a>
       </figure>
     </div>
     <div class="bc-step">
       <div>
-        <h3><span>03</span>Build both ends</h3>
-        <p>Lay three E rails flat with centers 1¾″, 13½″ and 25¼″ from the back edge. Center two C halves over the rails. Leave 1½″ of plywood overhanging each side and 2″ of frame exposed at the back and lid.</p>
-        <p>Butt the halves on the middle E. Fasten C to all three rails, with screw rows ¾″ on each side of the seam.</p>
+        <h3><span class="step-num">08</span>Attach the bottom and flip the crate</h3>
+        <p>Fasten the back panel to the frame with the runners facing up. With help, flip the crate onto its runners.</p>
+        <p>Check for protruding screws, smooth any sharp edges and vacuum the crate.</p>
       </div>
       <figure>
-        <a href="{{ kit }}end.svg"><img src="{{ kit }}end.svg" width="556" height="471" loading="lazy" alt="Two plywood halves over three end rails. Eight open holes at the sides line up with the posts when the box is assembled."></a>
-        <figcaption>Leave the open holes for the corner posts in step 4.</figcaption>
-      </figure>
-    </div>
-    <div class="bc-step">
-      <div>
-        <h3><span>04</span>Join and square the walls</h3>
-        <p>With a helper, stand the walls on their lid edges, plywood out. Fit E between the sides, flush with D. Clamp the corners.</p>
-        <p>Measure both diagonals of the bare 84″ × 36″ frame. Adjust until they match at about <strong>91.39″</strong>. Screw the C overhangs into F. Test-fit the back before the glue sets.</p>
-      </div>
-      <figure>
-        <a href="{{ kit }}corners.svg"><img src="{{ kit }}corners.svg" width="960" height="540" loading="lazy" alt="Green end assemblies slide between the two side frames. C extends over the ends of the posts."></a>
-        <figcaption>C overlaps the 1½″ end face of F.</figcaption>
-      </figure>
-    </div>
-    <div class="bc-step">
-      <div>
-        <h3><span>05</span>Cut four strap slots</h3>
-        <p>Cut two <strong>⅜″ × 1¾″</strong> slots at P and two at N in the back only. Keep P at least 3½″ from the foot. Run the slots lengthwise, centered 2¼″ on each side of the centerline (4½″ apart).</p>
-        <p>Clamp scrap underneath. Drill ⅜″ holes 1⅜″ apart on center at each slot’s ends. Drill relief holes between them. Join with a hand saw or round file. Smooth both faces and test the webbing.</p>
-      </div>
-      <figure>
-        <a href="{{ kit }}slots.svg"><img src="{{ kit }}slots.svg" width="900" height="460" loading="lazy" alt="Pair of slots 4½ inches apart on center. A section shows the strap passing down through A, around solid J and back inside."></a>
-        <figcaption><a href="{{ kit }}workshop.pdf#page=3">Print the slot template</a> at actual size on US Letter. Check that both reference bars measure 2″. Leave J and the lid solid.</figcaption>
-      </figure>
-    </div>
-    <div class="bc-step">
-      <div>
-        <h3><span>06</span>Attach backers, runners and ribs</h3>
-        <p>Round the edges of J where the straps touch. Lay them flat along the outside centerline. Center one on N. At P, shift the block toward the scroll as needed to keep its end at least 2″ from the foot.</p>
-        <p>Stand the three H runners on their 1½″ edges across the back. Lay the three G ribs flat across the lid. Center each across its panel at 14″, 42″ and 70″ from the foot. For longer panels, use the midpoint and 14″ from each end.</p>
-        <p>Keep at least 1″ between J and H. Move the matching G if you move H. Glue and screw from inside A.</p>
-      </div>
-      <figure>
-        <a href="{{ kit }}rear.svg"><img src="{{ kit }}rear.svg" width="1020" height="580" loading="lazy" alt="Rear panel from outside. Example P and N marks sit on the centerline. Three H runners are 14, 42 and 70 inches from the foot."></a>
-        <a href="{{ kit }}back.svg"><img src="{{ kit }}back.svg" width="900" height="532" loading="lazy" alt="Inverted shell with the back facing up. Three runners H stand higher than the two orange strap backers J."></a>
-        <figcaption>Outside views. Dots show screw positions from inside. H projects 2½″, leaving 1″ below J for webbing.</figcaption>
-      </figure>
-    </div>
-    <div class="bc-step">
-      <div>
-        <h3><span>07</span>Install the straps and back</h3>
-        <p>Feed each strap’s plain end down one slot, around J and up the other slot. Keep the webbing flat and both buckles inside.</p>
-        <p>Tuck the loose ends inside. Set the back on the inverted walls, runners up. Glue and screw A to D and the adjoining E rails. With help, turn the crate onto its runners.</p>
-        <p>Center the K strips 11″ and 25″ across the inside foot wall. Leave ½″ at the back and lid. Screw each strip to all three E rails.</p>
-      </div>
-      <figure>
-        <a href="{{ kit }}foot.svg"><img src="{{ kit }}foot.svg" width="620" height="494" loading="lazy" alt="Inside the foot wall. Two 8 by 26 inch strips leave a 6 inch channel in the middle and 7 inches at the sides."></a>
-        <figcaption>The 6″ gap between the K strips aligns with the endpin.</figcaption>
-      </figure>
-    </div>
-    <div class="bc-step">
-      <div>
-        <h3><span>08</span>Predrill the lid</h3>
-        <p>Fit the lid with G facing out. Align the foot marks. Drill and circle the 30 perimeter holes.</p>
-        <p>Remove the lid. Check for protruding screws, smooth sharp edges and vacuum the crate. Let the glue cure and air out before packing.</p>
-      </div>
-      <figure>
-        <a href="{{ kit }}lid.svg"><img src="{{ kit }}lid.svg" width="940" height="618" loading="lazy" alt="Removable green lid A with ribs G facing out and 30 perimeter screw positions above the open crate."></a>
-        <figcaption>The ribs stay attached when you remove the lid.</figcaption>
+        <a href="{{ kit }}back.svg?v=85276fb0b"><img loading="lazy" decoding="async" alt="Bottom panel fastened to the inverted frame with H facing up." width="900" height="532" src="{{ kit }}back.svg?v=85276fb0b"></a>
       </figure>
     </div>
   </section>
-
   <section id="pack">
-    <p class="bc-kicker">Packing</p>
-    <h2>Support the bass on its back</h2>
+    <h2>Packing the bass</h2>
     <div class="bc-pair bc-photo">
       <div>
         <h3>Strings and fingerboard</h3>
-        <p>I loosened the strings slightly and slid a piece of foam between the strings and the fingerboard <strong>near the scroll, in line with the neck cam strap</strong>.</p>
-
+        <p>I loosened the strings slightly and slipped foam between the strings and the fingerboard. I placed it near the scroll, in line with the neck strap.</p>
         <h3>Back and neck</h3>
-        <p>Lay a sheet of upholstery foam under the body. Fit a separate block under the neck at N. The body should rest on the sheet with both straps loose and the scroll clear of the wood.</p>
-        <details>
-          <summary>Fit the neck block</summary>
-          <p>Measure from the back panel to the underside of the cased neck at N and 3″ to either side along the neck. Trim the foam to match the slope, allowing for compression.</p>
-          <p>The plan uses four 8″ × 6″ × 2″ layers in a cloth sleeve. For a 9″ gap, add 1″ of soft foam to that 8″ base. Adjust to your measurements.</p>
-          <p>Leave a channel under the block for the webbing. Extend the side pads above the strings and recess the foam cap to clear the strings and fingerboard.</p>
-        </details>
+        <p>I put the bass in its padded case and laid it on a sheet of upholstery foam. I trimmed a foam block with a knife to support the neck.</p>
         <h3>Endpin</h3>
-        <p>I cut a hole through several sheets of foam and slid them over the endpin to keep the strap from rubbing the bass. Leave the locking screw, tailgut and pin tip clear.</p>
+        <p>I cut a hole through several pieces of foam and pushed the endpin through. This kept the strap from rubbing against the bass.</p>
       </div>
-      <figure>
-        <a href="{{ kit }}endpin.webp"><img src="{{ kit }}endpin.webp" width="1260" height="1678" loading="lazy" alt="The endpin protrudes from the padded case beside the orange cam strap and the slot in the back panel."></a>
-        <figcaption>Endpin restraint and strap slot in the back panel.</figcaption>
-      </figure>
+      <div>
+        <figure>
+          <a href="{{ kit }}endpin.webp"><img loading="lazy" decoding="async" alt="The endpin protrudes from the green case beside the orange webbing." width="1260" height="1678" src="{{ kit }}endpin.webp"></a>
+        </figure>
+      </div>
     </div>
     <div class="bc-pair bc-photo bc-fill">
-      <figure>
-        <a class="bc-marked" href="{{ kit }}packed.webp">
-          <img src="{{ kit }}packed.webp" width="1260" height="1678" loading="lazy" alt="Packed crate viewed from above. The neck strap crosses the green case near the scroll. Bagged bedding fills the gaps alongside the bass.">
-          <span aria-hidden="true" class="bc-pin bc-neck"><b>Neck strap</b></span>
-          <span aria-hidden="true" class="bc-pin bc-bags"><b>Bedding</b></span>
-        </a>
-        <figcaption>The foam under the strings sits inside the case, directly beneath the padded neck strap.</figcaption>
-      </figure>
       <div>
-        <h3>Secure the two cam straps</h3>
-        <p>Check that the bass can’t rock or slide. Fit one cam strap at the neck and one at the endpin socket. Pad the buckles and keep them to the side. Use your fingertips to take up slack. Keep pressure off the strings, fingerboard and endpin shaft.</p>
-        <p>If the neck moves, the foam collapses or the endpin tilts, loosen the strap and refit the padding.</p>
-        <h3>Fill the gaps</h3>
-        <p>Once both straps were secure, I checked that the back still rested on the foam. I packed pillows and soft blankets in contractor bags along the sides and bottom of the bass and added a few desiccant packets.</p>
-        <h3>Close the crate</h3>
-        <p>Secure loose webbing. Check bridge clearance with a straightedge across the rim. Keep the top plate clear. Lower the lid with a helper.</p>
-        <p>The lid must sit flush under its own weight. Adjust the padding if needed, then install the 30 perimeter screws. Never use the screws to pull the lid down.</p>
+        <figure>
+          <a href="{{ kit }}packed.webp" class="bc-marked"><img loading="lazy" decoding="async" alt="Padded neck strap and bagged bedding alongside the bass in its case." width="1260" height="1678" src="{{ kit }}packed.webp"><span aria-hidden="true" class="bc-pin bc-neck"><b>Neck strap</b></span><span aria-hidden="true" class="bc-pin bc-bags"><b>Bedding</b></span></a><figcaption>The foam under the strings is inside the case, directly beneath the neck strap.</figcaption>
+        </figure>
+      </div>
+      <div>
+        <h3>Cam straps</h3>
+        <p>I secured the neck and endpin with separate cam straps. I checked that the back of the bass still rested on the foam.</p>
+        <p>Keep the buckles to the side. Take up the slack by hand without compressing the foam.</p>
+        <h3>Pillows and blankets</h3>
+        <p>I packed pillows and soft blankets in contractor bags along the sides and bottom of the bass. I also added a few desiccant packets.</p>
+      </div>
+    </div>
+    <div class="bc-pair bc-photo bc-close">
+      <div>
+        <h3>Fit the lid</h3>
+        <p>Check that the bass is supported and can’t slide. Lay a straightedge across the rim to check clearance above the bridge.</p>
+        <p>Lower the lid with the ribs facing out. It should sit flush under its own weight. Screw it to the frame without glue.</p>
+      </div>
+      <div>
+        <figure>
+          <a href="{{ kit }}lid.svg?v=fdaf69399"><img loading="lazy" decoding="async" alt="Lower the lid onto the packed crate with the ribs facing out." width="940" height="618" src="{{ kit }}lid.svg?v=fdaf69399"></a>
+        </figure>
       </div>
     </div>
   </section>
   <section id="move">
-    <p class="bc-kicker">Transport</p>
-    <h2>Load the crate flat</h2>
-    <p>The plans estimate <strong>150–190 lb</strong> empty. Check door clearances with the empty crate. Use a crew and rated moving equipment. Never lift by the ribs or straps.</p>
+    <h2>Secure the crate</h2>
+    <p>Get help moving the crate. Keep the lid clear and use rated restraints for your load.</p>
+    <p>I laid the crate flat so the foam supported the bass. I used one ratchet strap to secure the crate to the back of my PODS container and keep it from shifting in transit.</p>
     <figure class="bc-last">
-      <a href="{{ kit }}loaded.webp"><img src="{{ kit }}loaded.webp" width="1680" height="1262" loading="lazy" alt="The closed crate rests on its three runners at the back of the PODS container with a yellow ratchet strap across the side."></a>
-      <figcaption>I secured the crate to the back of my PODS container with one ratchet strap.</figcaption>
+      <a href="{{ kit }}loaded.webp"><img loading="lazy" decoding="async" alt="Closed crate secured to the back of the container." width="1680" height="1262" src="{{ kit }}loaded.webp"></a>
     </figure>
-    <p>Rest the crate on all three runners so the foam supports the bass’s weight. Secure it across the reinforced areas. Keep it dry and do not stack anything on the lid. The crate has no tested freight, drop or stacking rating.</p>
-    <p>Follow <a href="https://www.pods.com/resource-center/packing-and-loading-tips">PODS loading guidance</a>. Choose rated restraints, anchors and edge protectors for your load.</p>
-    <p>Open the crate flat. If the bass is cold, let it warm gradually in its case. Have the bridge and soundpost checked before tuning.</p>
-    <div class="bc-tail"><a href="{{ kit }}workshop.pdf">Download the three shop sheets ↓</a><a href="#crate-guide">Back to the top ↑</a></div>
   </section>
 </div>
-<script defer src="{{ kit }}guide.js?v=2"></script>
+<script defer src="{{ kit }}guide.js?v=80bd267cb"></script>

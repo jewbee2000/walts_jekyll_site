@@ -16,30 +16,6 @@
 <polyline points="320.80,103.00 520.00,103.00" fill="none" stroke="#176d65" stroke-width="1.4" stroke-dasharray="6 5"/>
 <polyline points="88.00,379.00 287.20,379.00" fill="none" stroke="#176d65" stroke-width="1.4" stroke-dasharray="6 5"/>
 <polyline points="320.80,379.00 520.00,379.00" fill="none" stroke="#176d65" stroke-width="1.4" stroke-dasharray="6 5"/>
-<circle cx="160.00" cy="112.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
-<circle cx="160.00" cy="232.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
-<circle cx="160.00" cy="250.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
-<circle cx="160.00" cy="370.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
-<circle cx="256.00" cy="112.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
-<circle cx="256.00" cy="232.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
-<circle cx="256.00" cy="250.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
-<circle cx="256.00" cy="370.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
-<circle cx="352.00" cy="112.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
-<circle cx="352.00" cy="232.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
-<circle cx="352.00" cy="250.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
-<circle cx="352.00" cy="370.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
-<circle cx="448.00" cy="112.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
-<circle cx="448.00" cy="232.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
-<circle cx="448.00" cy="250.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
-<circle cx="448.00" cy="370.00" r="3.6" fill="#193f3d" stroke="#faf8f2" stroke-width="1"/>
-<circle cx="97.00" cy="151.00" r="4.4" fill="#faf8f2" stroke="#ad4d26" stroke-width="2.2"/>
-<circle cx="97.00" cy="199.00" r="4.4" fill="#faf8f2" stroke="#ad4d26" stroke-width="2.2"/>
-<circle cx="97.00" cy="283.00" r="4.4" fill="#faf8f2" stroke="#ad4d26" stroke-width="2.2"/>
-<circle cx="97.00" cy="331.00" r="4.4" fill="#faf8f2" stroke="#ad4d26" stroke-width="2.2"/>
-<circle cx="511.00" cy="151.00" r="4.4" fill="#faf8f2" stroke="#ad4d26" stroke-width="2.2"/>
-<circle cx="511.00" cy="199.00" r="4.4" fill="#faf8f2" stroke="#ad4d26" stroke-width="2.2"/>
-<circle cx="511.00" cy="283.00" r="4.4" fill="#faf8f2" stroke="#ad4d26" stroke-width="2.2"/>
-<circle cx="511.00" cy="331.00" r="4.4" fill="#faf8f2" stroke="#ad4d26" stroke-width="2.2"/>
 <polyline points="88.00,74.00 88.00,44.00" fill="none" stroke="#6c8982" stroke-width="1.25" />
 <polyline points="520.00,74.00 520.00,44.00" fill="none" stroke="#6c8982" stroke-width="1.25" />
 <polyline points="88.00,52.00 520.00,52.00" fill="none" stroke="#193f3d" stroke-width="1.6" />
