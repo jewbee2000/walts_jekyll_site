@@ -30,7 +30,7 @@
   const viewer = document.createElement("dialog");
   viewer.className = "bc-viewer";
   viewer.setAttribute("aria-label", "Enlarged project image");
-  viewer.innerHTML = '<div><button type="button" aria-pressed="false">Zoom in</button><button type="button" autofocus>Close ×</button></div><section tabindex="0"><img alt=""></section>';
+  viewer.innerHTML = '<div><button type="button" aria-pressed="false">Zoom in</button><button type="button" autofocus>Close ×</button></div><section tabindex="0"><span class="bc-zoom"><img alt=""></span></section>';
   document.body.append(viewer);
   const [zoom, close] = viewer.querySelectorAll("button");
   const viewport = viewer.querySelector("section");
@@ -49,6 +49,10 @@
     link.addEventListener("click", e => {
       if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
       e.preventDefault();
+      const frame = picture.parentElement;
+      frame.classList.toggle("bc-marked", link.classList.contains("bc-marked"));
+      frame.querySelectorAll(".bc-pin").forEach(pin => pin.remove());
+      link.querySelectorAll(".bc-pin").forEach(pin => frame.append(pin.cloneNode(true)));
       picture.src = link.href;
       picture.alt = link.querySelector("img").alt;
       resetZoom(false);
